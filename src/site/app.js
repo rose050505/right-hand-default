@@ -17,7 +17,7 @@ document.addEventListener('click', async (e) => {
 });
 
 // 엄지로 긋기
-const pad = $('.pad');
+const pad = $('.pad:not(#t-pad)');
 if (pad) {
   const cv = $('canvas', pad), g = cv.getContext('2d'), line = $('.say', pad), first = line.innerHTML; let pts = null;
   const size = () => { const r = pad.getBoundingClientRect(), k = devicePixelRatio || 1; cv.width = r.width * k; cv.height = r.height * k; g.setTransform(k, 0, 0, k, 0, 0); g.lineCap = g.lineJoin = 'round'; g.strokeStyle = '#ffcf33'; };
