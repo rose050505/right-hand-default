@@ -7,7 +7,7 @@ export class GenRankError extends Error {
   constructor(message, { status, code } = {}) { super(message); this.status = status; this.code = code; }
 }
 
-export function client({ key, base = 'https://www.genrank.com/api/v2', fetchImpl = fetch, sleep = wait, timeoutMs = 20000, maxWaitSec = 90, gapMs = 2200 } = {}) {
+export function client({ key, base = 'https://www.genrank.com/api/v2', fetchImpl = fetch, sleep = wait, timeoutMs = 20000, maxWaitSec = 90, gapMs = 6500 } = {}) {
   if (!key) throw new GenRankError('GENRANK_API_KEY 가 없습니다. .env.example 을 보세요.', { code: 'NO_KEY' });
   let last = 0;
   return async function get(path, params = {}) {
@@ -27,7 +27,7 @@ export function client({ key, base = 'https://www.genrank.com/api/v2', fetchImpl
       }
       if (res.ok) {
         const body = await res.json();
-        return { body, stale: res.headers.get('x-genrank-stale') };
+        return { body, stale: res.headers.get('x-genrank-stale'), left: { day: res.headers.get('x-quota-remaining'), month: res.headers.get('x-quota-month-remaining'), perDay: res.headers.get('x-quota-limit'), perMinute: res.headers.get('x-ratelimit-limit') } };
       }
       const err = await res.json().catch(() => ({}));
       const after = Number(res.headers.get('retry-after') || err.retry_after_seconds || 0);
@@ -39,19 +39,24 @@ export function client({ key, base = 'https://www.genrank.com/api/v2', fetchImpl
   };
 }
 
+// API 는 모델 이름을 주고, GenRank.com 화면은 서비스 이름을 쓴다. 사람이 아는 쪽으로 적는다.
+const SERVICE = [[/^openai\//, 'ChatGPT'], [/^anthropic\//, 'Claude'], [/^google\//, 'Gemini'], [/google-ai/, '구글 AI 개요'], [/naver-ai-(?:b|overview)/, '네이버 AI 브리핑'], [/naver-ai-(?:m|t)/, '네이버 AI탭']];
+export const service = (id, name) => SERVICE.find(([re]) => re.test(id))?.[1] || name || id;
+
 /** 응답 전문은 남기지 않는다. 우리가 센 것과 짧은 인용, 이름만 남긴다. */
 export function slim(body) {
   const names = new Map((body.models || []).map((m) => [m.model_id, m.name]));
+  const weight = new Map((body.models || []).map((m) => [m.model_id, m.weight]));
   return {
     slug: body.question.slug,
     text: body.question.text,
     category: body.question.categories?.[0] || null,
     week: body.week_start,
-    answers: (body.responses || []).map((r) => {
+    answers: [...(body.responses || [])].sort((a, b) => (weight.get(b.model_id) || 0) - (weight.get(a.model_id) || 0)).map((r) => {
       const ok = r.status !== 'empty' && r.status !== 'failed' && !!r.response_text;
       const h = ok ? findHand(r.response_text) : { says: false, kind: null, quote: null };
       return {
-        model: names.get(r.model_id) || r.model_id,
+        model: service(r.model_id, names.get(r.model_id)),
         ok,
         says: h.says,
         kind: h.kind,

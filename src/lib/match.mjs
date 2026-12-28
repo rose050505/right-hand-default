@@ -6,9 +6,11 @@ export function matchHand(name, table, group) {
   let best = null, bestLen = 0;
   for (const row of table) {
     if (group && row.group !== group) continue;
+    // 이름이 비슷한 다른 모델(Qi4D 와 Qi4D Max)에 붙지 않게 막는다.
+    if ((row.exclude || []).some((x) => n.includes(norm(x)))) continue;
     for (const alias of [row.name, ...(row.aliases || [])]) {
       const a = norm(alias);
-      if (a.length < 2) continue;
+      if (!a) continue;
       // 짧은 영문 별칭은 다른 낱말에 섞이기 쉬워 똑같을 때만 맞춘다.
       const hit = a.length <= (/[가-힣]/.test(a) ? 2 : 3) ? n === a : n.includes(a);
       if (hit && a.length > bestLen) { best = row; bestLen = a.length; }

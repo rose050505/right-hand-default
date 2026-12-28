@@ -29,6 +29,8 @@ const eUrl = (it, t) => (it.slug && !String(it.slug).startsWith('fake-') ? `${GR
 const slugOf = (row) => row.name.trim().toLowerCase().replace(/[^0-9a-z가-힣]+/g, '-').replace(/^-|-$/g, '');
 const toolOf = (row) => tools.find((t) => t.group === row.group);
 const SAY = { left_model: '왼손용이 따로 있어요', both: '어느 손으로든 쓸 수 있어요', right_only: '오른손용만 나와요', unknown: '아직 확인하지 못했어요' };
+const sayOf = (row) => (row.status === 'left_model' && row.kr === false ? '왼손용이 나와요. 국내에서 파는지는 확인하지 못했어요' : SAY[row.status]);
+const askShop = (row) => (row.status === 'left_model' ? `${row.buy_name || row.name}, 국내에서 살 수 있나요? 주문하면 얼마나 걸리나요?` : `${row.name}, 왼손용이 따로 있나요? 있으면 정확한 모델명을 알려 주세요.`);
 const count = (T) => { const ok = T.answers.filter((a) => a.ok); return { all: ok.length, says: ok.filter((a) => a.says).length }; };
 const josa = (w, a, b) => { const c = w.charCodeAt(w.length - 1) - 0xac00; return c >= 0 && c <= 11171 ? (c % 28 ? a : b) : b; };
 const shop = (q) => `https://search.shopping.naver.com/search/all?query=${encodeURIComponent(q)}`;
@@ -53,13 +55,19 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 <div class="wrap"><header class="top"><a class="brand" href="${BASE}">오른손 기준</a><button class="flip" type="button" data-flip>오른손으로 보기</button></header>
 <main>${body}</main></div>
 <footer><div class="wrap"><p><strong>출처: GenRank.com</strong>, ${md(now.week)} 측정 주. <a href="${GR}">GenRank.com</a>은 여러 AI 서비스에 매주 같은 질문을 하고 답을 공개합니다. 이 사이트는 그 답 원문에서 왼손잡이를 위한 말이 있는지 셉니다.</p>
-<p class="small">AI가 불러 준 이름은 품질이나 판매 순위가 아닙니다. 왼손용이 있는지는 GenRank.com 자료가 아니라 이 사이트가 제조사와 판매처 쪽을 열어 따로 확인했습니다. 사기 전에 모델명을 한 번 더 보세요.</p>
+<p class="small">AI가 불러 준 이름은 품질이나 판매 순위가 아닙니다. 왼손용이 있는지는 GenRank.com 자료가 아니라 이 사이트가 제조사와 판매처 페이지를 열어 따로 확인했습니다. 사기 전에 모델명을 한 번 더 보세요.</p>
 <p class="small"><a href="${BASE}about/">세는 방법과 한계</a>${REPO ? ` &nbsp; <a href="${esc(REPO)}">GitHub에서 코드 보기</a>` : ''}</p></div></footer>
 <div class="toast" role="status" aria-live="polite"></div></body></html>`;
 }
 
 const pages = [];
 const ogs = [];
+const acts = (row, buy) => {
+  const find = (y) => `<a class="btn ${y ? 'y' : 'o'}" href="${esc(shop(buy))}" rel="nofollow">이 이름으로 찾기</a>`, ask = (y) => `<button class="btn ${y ? 'y' : 'o'}" type="button" data-copy="${esc(askShop(row))}">가게에 물어볼 말 복사</button>`;
+  if (row.status === 'right_only') return `<button class="btn o" type="button" data-copy="${esc(`${row.name}처럼 쓸 수 있는 왼손용이 있나요? 정확한 모델명을 알려 주세요.`)}">대신할 것 물어보기</button>`;
+  if (row.status === 'unknown') return ask(true);
+  return row.kr === false ? ask(true) + find(false) : `${find(true)}<button class="btn o" type="button" data-copy="${esc(buy)}">이름 복사</button>`;
+};
 const toolLine = (t) => { const T = now.tools[t.id]; if (!T) return '이번 주 답을 받지 못했어요'; const c = count(T); return c.says ? `답 ${c.all}개 중 ${c.says}개만 왼손을 말해요` : `답 ${c.all}개 중 왼손 얘기 0`; };
 const mark = (q) => esc(q).replace(/(왼손\s*(?:잡이\s*용|잡이|전용|용)?|좌우\s*(?:대칭|교체)|양손\s*(?:잡이|용)|레프티|좌타|left[- ]hand(?:ed)?|lefty)/i, '<mark>$1</mark>');
 
@@ -82,22 +90,24 @@ for (const t of tools) {
   const table = hands.filter((h) => h.group === t.group && h.status !== 'unknown');
   const next = `${table.length ? `<section class="next"><h2>확인해 둔 ${t.label} 이름</h2>${table.map((h) => `<a href="${BASE}i/${encodeURIComponent(slugOf(h))}/">${esc(h.name)}</a>`).join('')}</section>` : ''}<nav class="next" aria-label="다른 물건"><h2>다른 물건도 볼까요</h2>${others.map((o) => `<a href="${BASE}q/${o.id}/">${o.label}</a>`).join('')}</nav>`;
   if (!T) { pages.push({ path: `q/${t.id}/`, og: t.id, title: `${t.label}, 왼손에도 맞을까? | 오른손 기준`, desc: t.why, body: head('<p class="verdict">이번 주 답을 받지 못했어요.</p>') + next }); ogs.push({ id: t.id, art: t.art, big: `${t.label},\n왼손에도 맞을까?`, sub: '오른손 기준' }); continue; }
-  const c = count(T), rows = rowsFor(T.answers, hands, t.group), known = rows.filter((r) => r.status !== 'unknown'), unk = rows.filter((r) => r.status === 'unknown');
+  const c = count(T), rows = rowsFor(T.answers, hands, t.group), known = rows.filter((r) => r.status !== 'unknown').sort((a, b) => (a.row.kr === false) - (b.row.kr === false)), unk = rows.filter((r) => r.status === 'unknown');
   const can = known.filter((r) => r.status === 'left_model' || r.status === 'both');
+  const alt = hands.filter((h) => h.group === t.group && h.kr && h.status === 'left_model' && !h.generic && !rows.some((r) => r.row === h));
   const verdict = c.says === 0 ? `AI의 답 ${c.all}개 가운데 왼손을 말한 답은 <b>하나도 없어요.</b>` : `AI의 답 ${c.all}개 가운데 왼손을 말한 답은 <b>${c.says}개</b>뿐이에요.`;
   const hidden = can.length ? `<p class="verdict">${c.says < c.all ? '그런데 ' : ''}답에 나온 이름 중 <b>${can.length}가지</b>는 왼손으로 쓸 수 있어요.</p>` : '';
   const item = (r) => {
     const buy = r.row.buy_name || r.name, src = r.row.evidence_url;
-    return `<li><h3><a href="${BASE}i/${encodeURIComponent(slugOf(r.row))}/">${esc(r.status === 'left_model' ? buy : r.name)}</a></h3><p class="st ${r.status}">${SAY[r.status]}</p><p>${esc(r.row.note || '')}</p>
-<p class="small">답 ${c.all}개 중 ${r.count}개가 <a href="${esc(eUrl(r, t))}">${esc(r.name)}</a>${josa(r.name, '을', '를')} 불렀어요. ${src ? `<a href="${esc(src)}" rel="nofollow">${r.row.source_kind === 'maker' ? '제조사 쪽' : '판매처 쪽'}에서 확인</a> (${short(r.row.checked)})` : ''}</p>
-<div class="acts">${r.status === 'right_only' ? `<button class="btn o" type="button" data-copy="${esc(`${r.name}처럼 쓸 수 있는 왼손용이 있나요? 정확한 모델명을 알려 주세요.`)}">대신할 것 물어보기</button>` : `<a class="btn y" href="${esc(shop(buy))}" rel="nofollow">이 이름으로 찾기</a><button class="btn o" type="button" data-copy="${esc(buy)}">이름 복사</button>`}</div></li>`;
+    return `<li><h3><a href="${BASE}i/${encodeURIComponent(slugOf(r.row))}/">${esc(r.status === 'left_model' ? buy : r.name)}</a></h3><p class="st ${r.status}">${sayOf(r.row)}</p><p>${esc(r.row.note || '')}</p>
+<p class="small">답 ${c.all}개 중 ${r.count}개가 <a href="${esc(eUrl(r, t))}">${esc(r.name)}</a>${josa(r.name, '을', '를')} 불렀어요. ${src ? `<a href="${esc(src)}" rel="nofollow">${r.row.source_kind === 'maker' ? '제조사 페이지' : '판매처 페이지'}에서 확인</a> (${short(r.row.checked)})` : ''}</p>
+<div class="acts">${acts(r.row, buy)}</div></li>`;
   };
   const reask = `나는 왼손잡이야. ${T.text.replace(/\s*\(가짜 질문\)/, '').replace(/([^.?!])$/, '$1.')} 왼손용이 따로 있으면 정확한 모델명까지 알려 줘. 오른손용밖에 없으면 그렇다고 말해 줘.`;
   const share = `${t.label} 사려는 왼손잡이라면: AI의 답 ${c.all}개 중 왼손을 말한 답은 ${c.says}개${can.length ? `, 왼손으로 쓸 수 있는 이름은 ${can.length}가지` : ''}.`;
   pages.push({ path: `q/${t.id}/`, og: t.id, title: `왼손잡이 ${t.label}, 무엇을 사야 할까? | 오른손 기준`, desc: `AI의 답 ${c.all}개 중 왼손을 말한 답은 ${c.says}개. ${can.slice(0, 3).map((r) => (r.status === 'left_model' && r.row.buy_name) || r.name).join(', ')}${can.length ? '처럼 왼손으로 쓸 수 있는 이름과 확인한 곳을 적었어요.' : t.why}`,
     ld: { '@context': 'https://schema.org', '@type': 'ItemList', name: `왼손으로 쓸 수 있는 ${t.label}`, itemListOrder: 'https://schema.org/ItemListUnordered', itemListElement: can.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.row.buy_name || r.name, url: `${SITE}/i/${encodeURIComponent(slugOf(r.row))}/` })) },
     body: `${head(`<p class="verdict">${verdict}</p>${hidden}`)}
-<section class="sheet"><h2><span class="l">왼손으로 사려면 이 이름으로</span><span class="r">왼손잡이에게 주려면 이 이름으로</span></h2>${known.length ? `<ul class="buy">${known.map(item).join('')}</ul>` : '<p>답에 나온 이름 가운데 왼손용을 확인한 것이 아직 없어요. 아래 말을 가게에 물어보세요.</p>'}
+<section class="sheet"><h2><span class="l">왼손으로 사려면 이 이름으로</span><span class="r">왼손잡이에게 주려면 이 이름으로</span></h2>${known.length ? `<ul class="buy">${known.slice(0, 4).map(item).join('')}</ul>${known.length > 4 ? `<details class="more"><summary>${known.length - 4}가지 더 보기</summary><ul class="buy">${known.slice(4).map(item).join('')}</ul></details>` : ''}` : '<p>답에 나온 이름 가운데 왼손용을 확인한 것이 아직 없어요. 아래 말을 가게에 물어보세요.</p>'}
+${alt.length ? `<h2 style="margin-top:34px">답에는 없었지만 국내에서 왼손용을 파는 것</h2><ul class="buy">${alt.map((h) => `<li><h3><a href="${BASE}i/${encodeURIComponent(slugOf(h))}/">${esc(h.buy_name)}</a></h3><p>${esc(h.note)}</p><p class="small"><a href="${esc(h.evidence_url)}" rel="nofollow">제조사 페이지에서 확인</a> (${short(h.checked)})</p><div class="acts">${acts(h, h.buy_name)}</div></li>`).join('')}</ul>` : ''}
 ${unk.length ? `<h2 style="margin-top:34px">확인하지 못한 이름</h2><p>왼손용이 없다는 뜻은 아니에요. 사기 전에 물어보세요.</p><ul class="rest">${unk.slice(0, 18).map((r) => `<li><a href="${esc(eUrl(r, t))}">${esc(r.name)}</a></li>`).join('')}</ul><div class="acts"><button class="btn o" type="button" data-copy="${esc(`${unk[0].name}, 왼손용이 따로 있나요? 있으면 정확한 모델명을 알려 주세요.`)}">가게에 물어볼 말 복사</button></div>` : ''}
 <p class="small" style="margin:20px 0 0">이름 출처: GenRank.com, ${md(T.week)} 측정 주. 왼손용 확인: 오른손 기준</p></section>
 <section class="ask"><h2>AI에게는 이렇게 다시 물어보세요</h2><blockquote>${esc(reask)}</blockquote><div class="acts"><button class="btn y" type="button" data-copy="${esc(reask)}">질문 복사</button><button class="btn o" type="button" data-share="${esc(share)}"><span class="l">친구에게 보내기</span><span class="r">왼손잡이에게 보내기</span></button></div></section>
@@ -113,14 +123,14 @@ for (const row of hands) {
   const t = toolOf(row); if (!t) continue;
   const id = slugOf(row), T = now.tools[t.id], buy = row.buy_name || row.name;
   const r = T ? rowsFor(T.answers, hands, t.group).find((x) => x.row === row) : null;
-  names.push({ name: row.name, say: `${t.label}. ${SAY[row.status]}`, url: `${BASE}i/${encodeURIComponent(id)}/`, keys: [...new Set([row.name, ...(row.aliases || []), row.buy_name].filter(Boolean).map(norm))] });
-  const v = { left_model: `네, <b>왼손용이 따로 있어요.</b>`, both: `<b>어느 손으로든</b> 쓸 수 있어요.`, right_only: '아니요, <b>오른손용만</b> 나와요.', unknown: '<b>아직 확인하지 못했어요.</b>' }[row.status];
+  names.push({ name: row.name, say: `${t.label}. ${sayOf(row)}`, url: `${BASE}i/${encodeURIComponent(id)}/`, keys: [...new Set([row.name, ...(row.aliases || []), row.buy_name].filter(Boolean).map(norm))] });
+  const v = { left_model: row.kr === false ? '네, <b>왼손용이 나와요.</b> 국내에서 파는지는 확인하지 못했어요.' : '네, <b>왼손용이 따로 있어요.</b>', both: `<b>어느 손으로든</b> 쓸 수 있어요.`, right_only: '아니요, <b>오른손용만</b> 나와요.', unknown: '<b>아직 확인하지 못했어요.</b>' }[row.status];
   const plain = v.replace(/<[^>]+>/g, '');
   pages.push({ path: `i/${id}/`, og: t.id, title: `${row.name} 왼손용 있나요? | 오른손 기준`, desc: `${plain} ${row.status === 'left_model' ? `가게에서 찾을 이름은 ${buy}. ` : ''}${row.note || ''}`.slice(0, 150),
     ld: { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [{ '@type': 'Question', name: `${row.name} 왼손용이 있나요?`, acceptedAnswer: { '@type': 'Answer', text: `${plain} ${row.note || ''}` } }] },
     body: `<div class="hero"><div class="flipme">${art[t.art]}</div><div><h1>${esc(row.name)}, 왼손용 있나요?</h1><p class="verdict">${v}</p><p class="why">${esc(row.note || '')}</p>
-<div class="acts">${row.status === 'left_model' || row.status === 'both' ? `<a class="btn y" href="${esc(shop(buy))}" rel="nofollow">${esc(buy)} 찾기</a><button class="btn o" type="button" data-copy="${esc(buy)}">이름 복사</button>` : `<button class="btn y" type="button" data-copy="${esc(`${row.name}, 왼손용이 따로 있나요? 있으면 정확한 모델명을 알려 주세요.`)}">가게에 물어볼 말 복사</button>`}</div>
-<p class="small" style="margin-top:18px">${row.evidence_url ? `<a href="${esc(row.evidence_url)}" rel="nofollow">${row.source_kind === 'maker' ? '제조사 쪽' : '판매처 쪽'}에서 확인</a> (${short(row.checked)}). ` : ''}${r ? `${md(now.week)} 측정 주에 AI의 답 ${count(T).all}개 중 ${r.count}개가 이 이름을 불렀어요. <a href="${esc(eUrl(r, t))}">출처: GenRank.com</a>` : `${md(now.week)} 측정 주의 답에는 이 이름이 없었어요. <a href="${qUrl(t)}">출처: GenRank.com</a>`}</p></div></div>
+<div class="acts">${acts(row, buy)}</div>
+<p class="small" style="margin-top:18px">${row.evidence_url ? `<a href="${esc(row.evidence_url)}" rel="nofollow">${row.source_kind === 'maker' ? '제조사 페이지' : '판매처 페이지'}에서 확인</a> (${short(row.checked)}). ` : ''}${r ? `${md(now.week)} 측정 주에 AI의 답 ${count(T).all}개 중 ${r.count}개가 이 이름을 불렀어요. <a href="${esc(eUrl(r, t))}">출처: GenRank.com</a>` : `${md(now.week)} 측정 주의 답에는 이 이름이 없었어요. <a href="${qUrl(t)}">출처: GenRank.com</a>`}</p></div></div>
 <nav class="next"><a href="${BASE}q/${t.id}/">왼손으로 쓸 수 있는 ${t.label} 모두 보기</a></nav>` });
 }
 
@@ -129,17 +139,17 @@ pages.push({ path: 'about/', og: 'home', title: '세는 방법과 한계 | 오�
   body: `<h1>세는 방법과 한계</h1><div class="lead" style="font-size:18px;font-weight:500">
 <h2>무엇을 셌나</h2><p>손 모양이 갈리는 물건 여섯 가지의 질문을 골라 <a href="https://www.genrank.com/data/api">GenRank.com API</a>로 AI 서비스마다의 답 원문을 매주 읽어요. 답에 왼손잡이를 위한 말이 있으면 하나로 세요. 왼손용, 왼손잡이라면, 좌우 교체 같은 말이에요.</p>
 <p>글자만 보고 세지는 않아요. 기타 답의 왼손으로 코드를 잡는다는 말이나 빵칼의 양손 그립은 왼손잡이 얘기가 아니라서 빼요. 규칙과 시험은 코드에 있어요.</p>
-<h2>왼손용은 어떻게 확인했나</h2><p>제조사 쪽을 먼저, 없으면 판매처 쪽을 열어 확인했고 주소와 날짜를 붙였어요. 찾지 못한 것은 없다고 하지 않고 확인하지 못했다고 적어요. 지금 ${hands.length}개 이름 가운데 ${hands.filter((h) => h.status !== 'unknown').length}개를 확인했어요.</p>
+<h2>왼손용은 어떻게 확인했나</h2><p>제조사 페이지를 먼저, 없으면 판매처 페이지를 열어 확인했고 주소와 날짜를 붙였어요. 찾지 못한 것은 없다고 하지 않고 확인하지 못했다고 적어요. 지금 ${hands.length}개 이름 가운데 ${hands.filter((h) => h.status !== 'unknown').length}개를 확인했어요.</p>
 <h2>한계</h2><p>질문 하나에 답이 여섯 개뿐이라 한 주 숫자는 흔들려요. 질문에 왼손이라는 말이 없었으니 AI가 모른다는 뜻도 아니에요. 묻지 않으면 말해 주지 않는다는 뜻이에요. 그래서 다시 물을 말을 함께 드려요.</p>
 <p>손 맞히기는 엄지로 그은 선이 휜 쪽을 보는 셈이에요. 선은 브라우저 안에서만 쓰고 어디에도 보내지 않아요. 틀리면 위쪽 단추로 바꾸세요.</p></div>` });
 
 // 손 맞히기 시험지 (검색에 안 걸리게 둔다)
-pages.push({ path: 'handtest/', og: 'home', noindex: true, title: '손 맞히기 시험지 | 오른손 기준', desc: '엄지로 그은 선으로 손을 얼마나 맞히는지 재는 쪽', body: `<h1 style="font-size:32px">손 맞히기 시험지</h1><p id="t-say" class="lead"></p><div class="pad" id="t-pad" style="height:300px"><canvas></canvas></div><p class="acts" style="margin-top:14px"><button class="btn y" id="t-copy" type="button">결과 복사</button><button class="btn o" id="t-new" type="button">다음 사람</button></p><p id="t-sum" class="small"></p><p class="small">이름은 받지 않아요. 결과는 이 기기에만 남아요.</p><script type="module" src="${BASE}handtest.js"></script>` });
+pages.push({ path: 'handtest/', og: 'home', noindex: true, title: '손 맞히기 시험지 | 오른손 기준', desc: '엄지로 그은 선으로 손을 얼마나 맞히는지 재는 페이지', body: `<h1 style="font-size:32px">손 맞히기 시험지</h1><p id="t-say" class="lead"></p><div class="pad" id="t-pad" style="height:300px"><canvas></canvas></div><p class="acts" style="margin-top:14px"><button class="btn y" id="t-copy" type="button">결과 복사</button><button class="btn o" id="t-new" type="button">다음 사람</button></p><p id="t-sum" class="small"></p><p class="small">이름은 받지 않아요. 결과는 이 기기에만 남아요.</p><script type="module" src="${BASE}handtest.js"></script>` });
 
 await rm(at('dist/'), { recursive: true, force: true });
 await mkdir(at('dist/og/'), { recursive: true });
 for (const p of pages) { await mkdir(at(`dist/${p.path}`), { recursive: true }); await writeFile(at(`dist/${p.path}index.html`), page(p)); }
-await writeFile(at('dist/404.html'), page({ path: '404.html', og: 'home', noindex: true, title: '없는 쪽이에요 | 오른손 기준', desc: '없는 쪽', body: `<h1>없는 쪽이에요</h1><p class="lead">물건 이름이 바뀌었을 수 있어요. <a href="${BASE}">첫 화면에서 다시 찾기</a></p>` }));
+await writeFile(at('dist/404.html'), page({ path: '404.html', og: 'home', noindex: true, title: '없는 페이지예요 | 오른손 기준', desc: '없는 페이지', body: `<h1>없는 페이지예요</h1><p class="lead">물건 이름이 바뀌었을 수 있어요. <a href="${BASE}">첫 화면에서 다시 찾기</a></p>` }));
 for (const f of ['style.css', 'app.js', 'handtest.js', 'icon.svg']) await cp(at(`src/site/${f}`), at(`dist/${f}`));
 await cp(at('src/lib/swipe.mjs'), at('dist/swipe.mjs'));
 if (existsSync(at('og/')) && !FAKE) await cp(at('og/'), at('dist/og/'), { recursive: true });

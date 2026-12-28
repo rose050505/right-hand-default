@@ -1,3 +1,695 @@
-[{"group":"mouse","name":"로지텍 Lift","aliases":["lift"],"status":"left_model","buy_name":"로지텍 Lift 왼손용","evidence_url":"https://example.com","source_kind":"maker","checked":"2026-12-29","note":"임시"},
-{"group":"mouse","name":"로지텍 MX Vertical","aliases":["mx vertical"],"status":"unknown","buy_name":null,"evidence_url":null,"source_kind":"none","checked":"2026-12-29","note":"임시"},
-{"group":"pen","name":"라미 사파리","aliases":["사파리"],"status":"left_model","buy_name":"라미 사파리 LH 닙","evidence_url":"https://example.com","source_kind":"maker","checked":"2026-12-29","note":"임시"}]
+[
+ {
+  "group": "mouse",
+  "name": "로지텍 Lift",
+  "aliases": [
+   "lift",
+   "로지텍 리프트",
+   "리프트"
+  ],
+  "status": "left_model",
+  "buy_name": "로지텍 Lift 왼손용 910-007321",
+  "kr": true,
+  "evidence_url": "https://www.logitech.com/ko-kr/shop/p/lift-vertical-ergonomic-mouse",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "한국 로지텍 페이지에 왼손용이 따로 있어요. 품번 910-007321이고 색은 그래파이트예요."
+ },
+ {
+  "group": "mouse",
+  "name": "아이노트 VM560RB",
+  "aliases": [
+   "vm560rb",
+   "vm560",
+   "inote vm560"
+  ],
+  "status": "left_model",
+  "buy_name": "아이노트 VM560RB 왼손",
+  "kr": true,
+  "evidence_url": "https://fusionfnc.co.kr/product/%EC%95%84%EC%9D%B4%EB%85%B8%ED%8A%B8-VM560RB-%EC%9D%B8%EC%B2%B4%EA%B3%B5%ED%95%99-%EB%B2%84%ED%8B%B0%EC%BB%AC-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EC%99%BC%EC%86%90-%EC%98%A4%EB%A5%B8%EC%86%90/89/category/42/display/1/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "같은 모델명으로 왼손과 오른손을 골라 사요. 주문할 때 왼손을 고르세요."
+ },
+ {
+  "group": "mouse",
+  "name": "앱코 WEM60",
+  "aliases": [
+   "wem60",
+   "abko wem60"
+  ],
+  "status": "right_only",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": "https://www.abko.co.kr/brand/detail.php?it_id=1728613055&device=pc",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "제조사 사양표에 오른손이라고 적혀 있어요.",
+  "exclude": [
+   "wem60pro"
+  ]
+ },
+ {
+  "group": "mouse",
+  "name": "로지텍 MX Vertical",
+  "aliases": [
+   "mx vertical",
+   "mx 버티컬"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "로지텍 제품 페이지에 왼손 얘기가 없어요. 같은 회사의 Lift에는 왼손용이 있어요."
+ },
+ {
+  "group": "mouse",
+  "name": "삼성 SM-M1300",
+  "aliases": [
+   "sm-m1300",
+   "삼성전자 sm-m1300q"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "mouse",
+  "name": "아이리버 EQwear-EV3",
+  "aliases": [
+   "ev3"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요.",
+  "exclude": []
+ },
+ {
+  "group": "mouse",
+  "name": "스마텍 STM-V1000",
+  "aliases": [
+   "stm-v1000"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "mouse",
+  "name": "로이체 RX-800V",
+  "aliases": [
+   "rx-800v"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "mouse",
+  "name": "레드빈 A59R",
+  "aliases": [
+   "a59r"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "pen",
+  "name": "라미 사파리",
+  "aliases": [
+   "lamy safari",
+   "사파리",
+   "lamy 사파리"
+  ],
+  "status": "left_model",
+  "buy_name": "라미 펜촉 스틸 LH (LMZ50 ST LH)",
+  "kr": true,
+  "evidence_url": "https://lamyshop.kr/product/%ED%8E%9C%EC%B4%89-%EC%8A%A4%ED%8B%B8-lh/3392/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "왼손용 펜촉(LH)이 따로 있어요. 라미 한국 온라인 스토어에서 펜촉만 팔아요. 펜은 그대로 두고 촉만 갈아 끼우면 돼요."
+ },
+ {
+  "group": "pen",
+  "name": "파이롯트 카쿠노",
+  "aliases": [
+   "kakuno",
+   "카쿠노"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손 전용은 찾지 못했어요."
+ },
+ {
+  "group": "pen",
+  "name": "플래티넘 프레피",
+  "aliases": [
+   "preppy",
+   "프레피"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "pen",
+  "name": "트위스비 에코",
+  "aliases": [
+   "twsbi eco",
+   "트위스비 에코"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "pen",
+  "name": "진하오 82",
+  "aliases": [
+   "jinhao 82"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "pen",
+  "name": "파이롯트 메트로폴리탄",
+  "aliases": [
+   "pilot metropolitan",
+   "메트로폴리탄"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용을 찾지 못했어요."
+ },
+ {
+  "group": "pen",
+  "name": "펠리칸 M200",
+  "aliases": [
+   "m200",
+   "pelikan m200"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "왼손용 촉을 찾지 못했어요."
+ },
+ {
+  "group": "guitar",
+  "name": "콜트 AD810",
+  "aliases": [
+   "cort ad810",
+   "ad810"
+  ],
+  "status": "left_model",
+  "buy_name": "콜트 AD810 LH OP",
+  "kr": false,
+  "evidence_url": "https://www.cortguitars.com/dp/standard-ad810/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "콜트 제품 페이지에 일부 색은 왼손용이 나온다고 적혀 있어요."
+ },
+ {
+  "group": "guitar",
+  "name": "콜트 AD880CE",
+  "aliases": [
+   "cort ad880ce",
+   "ad880ce"
+  ],
+  "status": "left_model",
+  "buy_name": "콜트 AD880CE LH",
+  "kr": false,
+  "evidence_url": "https://www.cortguitars.com/dp/standard-ad880ce/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "콜트 제품 페이지에 일부 색은 왼손용이 나온다고 적혀 있어요."
+ },
+ {
+  "group": "guitar",
+  "name": "헥스 F300 M LH",
+  "aliases": [
+   "hex f300 m lh",
+   "f300 m lh"
+  ],
+  "status": "left_model",
+  "buy_name": "헥스 F300 M LH",
+  "kr": true,
+  "evidence_url": "https://hexguitars.com/category/acoustics/87/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "헥스 한국 누리집의 통기타 목록에 왼손용으로 올라와 있어요."
+ },
+ {
+  "group": "guitar",
+  "name": "야마하 F310",
+  "aliases": [
+   "yamaha f310",
+   "f310"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "이 모델의 왼손용은 찾지 못했어요."
+ },
+ {
+  "group": "guitar",
+  "name": "고퍼우드 G110",
+  "aliases": [
+   "gopherwood g110",
+   "g110"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "이 모델의 왼손용은 찾지 못했어요."
+ },
+ {
+  "group": "guitar",
+  "name": "고퍼우드 i110",
+  "aliases": [
+   "gopherwood i110",
+   "i110"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "이 모델의 왼손용은 찾지 못했어요."
+ },
+ {
+  "group": "guitar",
+  "name": "헥스 F100",
+  "aliases": [
+   "hex f100",
+   "f100"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "이 모델의 왼손용은 찾지 못했어요. 헥스의 왼손용은 F300 M LH예요."
+ },
+ {
+  "group": "guitar",
+  "name": "헥스 F70",
+  "aliases": [
+   "hex f70",
+   "f70"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "이 모델의 왼손용은 찾지 못했어요. 헥스의 왼손용은 F300 M LH예요."
+ },
+ {
+  "group": "guitar",
+  "name": "콜트 Earth 100",
+  "aliases": [
+   "earth 100",
+   "earth100",
+   "어스 100"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "지금 제품 페이지에서 왼손용 표기를 찾지 못했어요."
+ },
+ {
+  "group": "driver",
+  "name": "테일러메이드 Qi4D",
+  "aliases": [
+   "taylormade qi4d",
+   "qi4d"
+  ],
+  "status": "left_model",
+  "buy_name": "테일러메이드 Qi4D 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/taylormade-qi4d-driver/left-handed-stiff-graphite-45dot75in-d-22647558851",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "좌타용이 나와요. 로프트마다 달라서 8도는 오른손용만 있어요.",
+  "exclude": [
+   "qi4d 맥스",
+   "qi4d max",
+   "qi4d ls"
+  ]
+ },
+ {
+  "group": "driver",
+  "name": "핑 G440 K",
+  "aliases": [
+   "ping g440 k",
+   "g440 k"
+  ],
+  "status": "left_model",
+  "buy_name": "핑 G440 K 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://ping.com/en-us/golf-clubs/drivers/g440-k-driver",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "핑 제품 페이지에 왼손과 오른손 모델이 모두 나온다고 적혀 있어요.",
+  "exclude": []
+ },
+ {
+  "group": "driver",
+  "name": "캘러웨이 Quantum Max",
+  "aliases": [
+   "callaway quantum max",
+   "quantum max",
+   "퀀텀 맥스"
+  ],
+  "status": "left_model",
+  "buy_name": "캘러웨이 퀀텀 맥스 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/callaway-quantum-max-driver/left-handed-stiff-graphite-45dot75in-d-42647988052",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "좌타용이 나와요. 로프트마다 다를 수 있으니 각도까지 물어보세요.",
+  "exclude": [
+   "quantum max d",
+   "quantum max-d",
+   "퀀텀 맥스 d"
+  ]
+ },
+ {
+  "group": "driver",
+  "name": "테일러메이드 Qi35",
+  "aliases": [
+   "taylormade qi35",
+   "qi35"
+  ],
+  "status": "left_model",
+  "buy_name": "테일러메이드 Qi35 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/taylormade-qi35-driver/left-handed-stiff-graphite-45dot75in-d-22543652263",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "좌타용이 나와요. 12도는 오른손용만 있어요.",
+  "exclude": [
+   "qi35 max",
+   "qi35 ls"
+  ]
+ },
+ {
+  "group": "driver",
+  "name": "코브라 OPTM",
+  "aliases": [
+   "cobra optm",
+   "optm",
+   "optm max-k"
+  ],
+  "status": "left_model",
+  "buy_name": "코브라 OPTM MAX-K 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/cobra-optm-max-k-driver/left-handed-stiff-c4399688",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "OPTM 가운데 MAX-K에서 좌타용을 확인했어요. 다른 OPTM은 따로 물어보세요.",
+  "exclude": [
+   "max-d",
+   "optm x",
+   "optm ls"
+  ]
+ },
+ {
+  "group": "driver",
+  "name": "핑 G430 MAX",
+  "aliases": [
+   "ping g430 max",
+   "g430 max",
+   "g430 맥스"
+  ],
+  "status": "left_model",
+  "buy_name": "핑 G430 MAX 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://ping.com/en-us/golf-clubs/drivers/g430-max-driver",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "핑 제품 페이지에 왼손과 오른손 모델이 모두 나온다고 적혀 있어요.",
+  "exclude": [
+   "10k"
+  ]
+ },
+ {
+  "group": "driver",
+  "name": "캘러웨이 엘리트",
+  "aliases": [
+   "callaway elyte",
+   "elyte",
+   "캘러웨이 엘리트"
+  ],
+  "status": "left_model",
+  "buy_name": "캘러웨이 엘리트 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/callaway-elyte-driver?archived_redirect=1",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "좌타용이 중고로 팔린 기록을 확인했어요. 새것이 있는지는 물어보세요.",
+  "exclude": [
+   "트리플",
+   "max",
+   "맥스"
+  ]
+ },
+ {
+  "group": "driver",
+  "name": "스릭슨 ZXi Max",
+  "aliases": [
+   "srixon zxi max",
+   "zxi max"
+  ],
+  "status": "left_model",
+  "buy_name": "스릭슨 ZXi MAX 드라이버 좌타용",
+  "kr": false,
+  "evidence_url": "https://us.dunlopsports.com/srixon/clubs/drivers/zxi-max-driver/zxi-max-driver/11242122.html",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "10.5도와 12도에 좌타용이 있어요. 9도는 오른손용만 있어요.",
+  "exclude": []
+ },
+ {
+  "group": "reel",
+  "name": "시마노 세도나",
+  "aliases": [
+   "shimano sedona",
+   "sedona",
+   "세도나"
+  ],
+  "status": "both",
+  "buy_name": "시마노 세도나",
+  "kr": null,
+  "evidence_url": "https://www.als.com/shimano-sedona-fj-hg-spinning-reel-10601756/p",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FJ 모델로 확인했으니 다른 해 모델이면 물어보세요."
+ },
+ {
+  "group": "reel",
+  "name": "시마노 나스키",
+  "aliases": [
+   "shimano nasci",
+   "nasci",
+   "나스키"
+  ],
+  "status": "both",
+  "buy_name": "시마노 나스키",
+  "kr": null,
+  "evidence_url": "https://www.tackledirect.com/shimano-nasci-fc-spinning-reels.html",
+  "source_kind": "retailer",
+  "checked": "2026-12-29",
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FC 모델로 확인했으니 다른 해 모델이면 물어보세요."
+ },
+ {
+  "group": "reel",
+  "name": "시마노 울테그라",
+  "aliases": [
+   "shimano ultegra",
+   "ultegra",
+   "울테그라"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "핸들을 바꿔 끼울 수 있는지 아직 확인하지 못했어요."
+ },
+ {
+  "group": "reel",
+  "name": "다이와 레가리스",
+  "aliases": [
+   "legalis",
+   "레가리스"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "핸들을 바꿔 끼울 수 있는지 아직 확인하지 못했어요."
+ },
+ {
+  "group": "knife",
+  "name": "빅토리녹스",
+  "aliases": [
+   "victorinox",
+   "스위스 클래식",
+   "fibrox"
+  ],
+  "status": "both",
+  "buy_name": "빅토리녹스 피브록스",
+  "kr": null,
+  "evidence_url": "https://www.victorinox.com/en-GB/Swiss-Classic-vs-Fibrox/cms/swiss-classic-vs-fibrox/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "스위스 클래식과 피브록스는 어느 손으로든 쓴다고 제조사가 적었어요. 톱니 칼은 따로 물어보세요."
+ },
+ {
+  "group": "knife",
+  "name": "글로벌",
+  "aliases": [
+   "global"
+  ],
+  "status": "both",
+  "buy_name": "글로벌 G-2",
+  "kr": null,
+  "evidence_url": "https://www.yoshikin.co.jp/2995/",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "대부분 양날이라 누구나 쓴다고 제조사가 답했어요. 외날인 데바와 야나기바는 왼손용을 따로 사야 해요."
+ },
+ {
+  "group": "knife",
+  "name": "슌 클래식",
+  "aliases": [
+   "shun classic",
+   "shun",
+   "슌",
+   "旬"
+  ],
+  "status": "both",
+  "buy_name": "슌 클래식",
+  "kr": null,
+  "evidence_url": "https://shun.kaiusa.com/faq",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "손잡이가 D자라 오른손 기준이에요. 제조사는 왼손잡이도 많이들 잘 쓴다고 답하면서, 먼저 쥐어 보라고 권해요."
+ },
+ {
+  "group": "knife",
+  "name": "즈윌링",
+  "aliases": [
+   "zwilling",
+   "henckels",
+   "헹켈",
+   "쌍둥이칼"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "어느 손으로든 쓰는지 제조사가 적은 글을 찾지 못했어요."
+ },
+ {
+  "group": "knife",
+  "name": "뷔스토프",
+  "aliases": [
+   "wusthof",
+   "wüsthof",
+   "우스토프",
+   "휘스토프"
+  ],
+  "status": "unknown",
+  "buy_name": null,
+  "kr": null,
+  "evidence_url": null,
+  "source_kind": "none",
+  "checked": "2026-12-29",
+  "note": "어느 손으로든 쓰는지 제조사 페이지를 아직 열어 확인하지 못했어요."
+ },
+ {
+  "group": "knife",
+  "name": "외날 칼",
+  "aliases": [
+   "데바",
+   "야나기바",
+   "외날",
+   "single bevel"
+  ],
+  "status": "left_model",
+  "buy_name": "왼손용 외날 칼",
+  "kr": null,
+  "evidence_url": "https://global.ichimonji.co.jp/pages/left-handed-knives",
+  "source_kind": "maker",
+  "checked": "2026-12-29",
+  "note": "한쪽만 간 칼은 왼손용을 따로 사야 해요. 데바와 야나기바가 여기 들어가요.",
+  "generic": true
+ }
+]

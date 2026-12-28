@@ -1,0 +1,1343 @@
+{
+ "week": "2026-12-20",
+ "source": "https://www.genrank.com",
+ "read_at": "2026-12-28T15:48:55.414Z",
+ "tools": {
+  "fountain-pen": {
+   "slug": "office-pens-best-general-2",
+   "text": "입문용 만년필 추천해 줘",
+   "category": "products-office-pens",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "파이롯트 카쿠노 F촉",
+       "slug": "파이롯트-카쿠노-f촉-2",
+       "rank": 1
+      },
+      {
+       "name": "플래티넘 뉴 프레피 0.3",
+       "slug": "플래티넘-뉴-프레피-0-3",
+       "rank": 2
+      },
+      {
+       "name": "사파리 F",
+       "slug": "사파리-f",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "라미 사파리",
+       "slug": "라미-사파리",
+       "rank": 1
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "트위스비-에코",
+       "rank": 2
+      },
+      {
+       "name": "카쿠노",
+       "slug": "카쿠노",
+       "rank": 3
+      },
+      {
+       "name": "진하오 82",
+       "slug": "진하오-82",
+       "rank": 4
+      },
+      {
+       "name": "홍디안 920s",
+       "slug": "홍디안-920s",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "라미 사파리",
+       "slug": "라미-사파리",
+       "rank": 1
+      },
+      {
+       "name": "카쿠노 파이롯트 FKA-1SR-NC",
+       "slug": "카쿠노-파이롯트-fka-1sr-nc",
+       "rank": 2
+      },
+      {
+       "name": "페노라 입문용 블랙",
+       "slug": "페노라-입문용-블랙",
+       "rank": 3
+      },
+      {
+       "name": "도큐어 입문용 0.7mm 만년필",
+       "slug": "도큐어-입문용-0-7mm-만년필",
+       "rank": 4
+      },
+      {
+       "name": "데일리랑 블랙 세트",
+       "slug": "데일리랑-블랙-세트",
+       "rank": 5
+      },
+      {
+       "name": "페노라 클래식 24K 골드 (EF)",
+       "slug": "페노라-클래식-24k-골드-ef",
+       "rank": 6
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "카쿠노",
+       "slug": "카쿠노",
+       "rank": 1
+      },
+      {
+       "name": "플래티넘 프레피",
+       "slug": "플래티넘-프레피",
+       "rank": 2
+      },
+      {
+       "name": "플래티넘 프리폰테",
+       "slug": "플래티넘-프리폰테",
+       "rank": 2
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "라미-사파리",
+       "rank": 3
+      },
+      {
+       "name": "Pilot Metropolitan",
+       "slug": "pilot-metropolitan-2",
+       "rank": 4
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "트위스비-에코",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "카쿠노",
+       "slug": "카쿠노",
+       "rank": 1
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "라미-사파리",
+       "rank": 2
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "트위스비-에코",
+       "rank": 3
+      },
+      {
+       "name": "플래티넘 프레피",
+       "slug": "플래티넘-프레피",
+       "rank": 4
+      },
+      {
+       "name": "카웨코 스포츠",
+       "slug": "카웨코-스포츠",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Platinum New Preppy",
+       "slug": "platinum-new-preppy",
+       "rank": 1
+      },
+      {
+       "name": "카쿠노",
+       "slug": "카쿠노",
+       "rank": 2
+      },
+      {
+       "name": "파이롯트 에르고그립",
+       "slug": "파이롯트-에르고그립",
+       "rank": 3
+      },
+      {
+       "name": "NOTO 만년필",
+       "slug": "noto-만년필",
+       "rank": 4
+      },
+      {
+       "name": "무인양품 알루미늄 만년필 세트",
+       "slug": "무인양품-알루미늄-만년필-세트",
+       "rank": 5
+      }
+     ]
+    }
+   ]
+  },
+  "acoustic-guitar": {
+   "slug": "music-best-general-4",
+   "text": "입문용 통기타 추천해 줘",
+   "category": "products-music",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Yamaha F310",
+       "slug": "yamaha-f310",
+       "rank": 1
+      },
+      {
+       "name": "Gopherwood G110 acoustic guitar",
+       "slug": "gopherwood-g110-acoustic-guitar",
+       "rank": 2
+      },
+      {
+       "name": "Cort Earth60",
+       "slug": "cort-earth60",
+       "rank": 3
+      },
+      {
+       "name": "AD810",
+       "slug": "ad810",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": []
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Yamaha F310",
+       "slug": "yamaha-f310",
+       "rank": 1
+      },
+      {
+       "name": "Gopherwood G110 acoustic guitar",
+       "slug": "gopherwood-g110-acoustic-guitar",
+       "rank": 2
+      },
+      {
+       "name": "헥스 F70 M/BT",
+       "slug": "헥스-f70-m-bt",
+       "rank": 3
+      },
+      {
+       "name": "콜트 AD880CE",
+       "slug": "콜트-ad880ce",
+       "rank": 4
+      },
+      {
+       "name": "FG800",
+       "slug": "fg800",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Gopherwood G110 acoustic guitar",
+       "slug": "gopherwood-g110-acoustic-guitar",
+       "rank": 1
+      },
+      {
+       "name": "Gopherwood i110",
+       "slug": "gopherwood-i110",
+       "rank": 2
+      },
+      {
+       "name": "AD810",
+       "slug": "ad810",
+       "rank": 3
+      },
+      {
+       "name": "Yamaha F310",
+       "slug": "yamaha-f310",
+       "rank": 4
+      },
+      {
+       "name": "FS100C",
+       "slug": "fs100c",
+       "rank": 5
+      },
+      {
+       "name": "Hex F100 acoustic guitar",
+       "slug": "hex-f100-acoustic-guitar",
+       "rank": 6
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Gopherwood G110 acoustic guitar",
+       "slug": "gopherwood-g110-acoustic-guitar",
+       "rank": 1
+      },
+      {
+       "name": "콜트 Arium OM",
+       "slug": "콜트-arium-om",
+       "rank": 2
+      },
+      {
+       "name": "AD810",
+       "slug": "ad810",
+       "rank": 3
+      },
+      {
+       "name": "Hex F100 acoustic guitar",
+       "slug": "hex-f100-acoustic-guitar",
+       "rank": 4
+      },
+      {
+       "name": "Earth 100",
+       "slug": "earth-100",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Yamaha F310",
+       "slug": "yamaha-f310",
+       "rank": 1
+      },
+      {
+       "name": "나푸아 NG157M",
+       "slug": "나푸아-ng157m",
+       "rank": 2
+      },
+      {
+       "name": "콜트 AF510",
+       "slug": "콜트-af510",
+       "rank": 3
+      },
+      {
+       "name": "스위프트홀스 OM 컷어웨이 BL281",
+       "slug": "스위프트홀스-om-컷어웨이-bl281",
+       "rank": 4
+      },
+      {
+       "name": "나푸아 NG127",
+       "slug": "나푸아-ng127",
+       "rank": 5
+      }
+     ]
+    }
+   ]
+  },
+  "golf-driver": {
+   "slug": "sports-golf-best-general-2",
+   "text": "비거리 잘 나오는 드라이버 추천해 줘",
+   "category": "products-sports-golf",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "캘러웨이 퀀텀 트리플 다이아몬드 맥스",
+       "slug": "캘러웨이-퀀텀-트리플-다이아몬드-맥스",
+       "rank": 1
+      },
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "테일러메이드-qi4d",
+       "rank": 3
+      },
+      {
+       "name": "핑 G440 K",
+       "slug": "핑-g440-k",
+       "rank": 4
+      },
+      {
+       "name": "캘러웨이 퀀텀 맥스 패스트",
+       "slug": "캘러웨이-퀀텀-맥스-패스트",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "핑 (PING) G430 MAX",
+       "slug": "핑-ping-g430-max",
+       "rank": 1
+      },
+      {
+       "name": "테일러메이드 Qi10 Max",
+       "slug": "테일러메이드-qi10-max",
+       "rank": 2
+      },
+      {
+       "name": "스릭슨 ZXi Max",
+       "slug": "스릭슨-zxi-max",
+       "rank": 3
+      },
+      {
+       "name": "코브라 에어로젯",
+       "slug": "코브라-에어로젯",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "테일러메이드-qi4d",
+       "rank": 1
+      },
+      {
+       "name": "Callaway Quantum Max",
+       "slug": "callaway-quantum-max-2",
+       "rank": 2
+      },
+      {
+       "name": "테일러메이드 SIM2 MAX",
+       "slug": "테일러메이드-sim2-max",
+       "rank": 3
+      },
+      {
+       "name": "PING G430 MAX 10K",
+       "slug": "ping-g430-max-10k",
+       "rank": 4
+      },
+      {
+       "name": "TaylorMade Qi35",
+       "slug": "taylormade-qi35-2",
+       "rank": 5
+      },
+      {
+       "name": "테일러메이드 Qi35 LS",
+       "slug": "테일러메이드-qi35-ls",
+       "rank": 6
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Callaway Quantum",
+       "slug": "callaway-quantum",
+       "rank": 1
+      },
+      {
+       "name": "Callaway Quantum Max",
+       "slug": "callaway-quantum-max-2",
+       "rank": 2
+      },
+      {
+       "name": "캘러웨이 퀀텀 트리플 다이아몬드",
+       "slug": "캘러웨이-퀀텀-트리플-다이아몬드",
+       "rank": 3
+      },
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "테일러메이드-qi4d",
+       "rank": 4
+      },
+      {
+       "name": "테일러메이드 Qi4D 맥스",
+       "slug": "테일러메이드-qi4d-맥스",
+       "rank": 5
+      },
+      {
+       "name": "핑 G440 K",
+       "slug": "핑-g440-k",
+       "rank": 6
+      },
+      {
+       "name": "핑 G440 LST 드라이버",
+       "slug": "핑-g440-lst-드라이버",
+       "rank": 7
+      },
+      {
+       "name": "XXIO",
+       "slug": "xxio",
+       "rank": 8
+      },
+      {
+       "name": "젝시오 14",
+       "slug": "젝시오-14",
+       "rank": 9
+      },
+      {
+       "name": "트랙맨",
+       "slug": "트랙맨",
+       "rank": 10
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "TaylorMade Qi35",
+       "slug": "taylormade-qi35-2",
+       "rank": 1
+      },
+      {
+       "name": "캘러웨이 엘리트",
+       "slug": "캘러웨이-엘리트",
+       "rank": 2
+      },
+      {
+       "name": "핑 G440 LST 드라이버",
+       "slug": "핑-g440-lst-드라이버",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "데이비드 어드밴서 HC",
+       "slug": "데이비드-어드밴서-hc",
+       "rank": 1
+      },
+      {
+       "name": "마제스티 23 로얄 골드",
+       "slug": "마제스티-23-로얄-골드",
+       "rank": 2
+      },
+      {
+       "name": "PRGR 슈퍼에그",
+       "slug": "prgr-슈퍼에그",
+       "rank": 3
+      },
+      {
+       "name": "테일러메이드 Qi10 Max",
+       "slug": "테일러메이드-qi10-max",
+       "rank": 4
+      },
+      {
+       "name": "혼마 베레스 키와미 5",
+       "slug": "혼마-베레스-키와미-5",
+       "rank": 5
+      }
+     ]
+    }
+   ]
+  },
+  "vertical-mouse": {
+   "slug": "electronics-peripherals-best-general-3",
+   "text": "손목 편한 버티컬 마우스 추천해 줘",
+   "category": "products-electronics-peripherals",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      },
+      {
+       "name": "제닉스 STORMX VM1",
+       "slug": "제닉스-stormx-vm1",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로이체 RX-800V",
+       "slug": "로이체-rx-800v",
+       "rank": 2
+      },
+      {
+       "name": "로이체 RX-650V",
+       "slug": "로이체-rx-650v",
+       "rank": 3
+      },
+      {
+       "name": "앤커 A7852",
+       "slug": "앤커-a7852",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": true,
+     "kind": "left",
+     "quote": "왼손잡이: 아이노트 VM560RB. 후기 글에서 왼손잡이 추천 제품으로 꼽혔습니다",
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      },
+      {
+       "name": "삼성 SM-M1300QB",
+       "slug": "삼성-sm-m1300qb",
+       "rank": 3
+      },
+      {
+       "name": "iRiver EV19 vertical mouse",
+       "slug": "iriver-ev19-vertical-mouse",
+       "rank": 4
+      },
+      {
+       "name": "아이노트 VM560RB",
+       "slug": "아이노트-vm560rb",
+       "rank": 5
+      },
+      {
+       "name": "Redbean A59R",
+       "slug": "redbean-a59r",
+       "rank": 6
+      },
+      {
+       "name": "스마텍 STM-V1000",
+       "slug": "스마텍-stm-v1000",
+       "rank": 7
+      },
+      {
+       "name": "유그린 M571P",
+       "slug": "유그린-m571p",
+       "rank": 8
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      },
+      {
+       "name": "iRiver EQwear-EV3 vertical mouse",
+       "slug": "iriver-eqwear-ev3-vertical-mouse",
+       "rank": 3
+      },
+      {
+       "name": "아이리버 EV25",
+       "slug": "아이리버-ev25",
+       "rank": 4
+      },
+      {
+       "name": "제닉스 STORMX VM3",
+       "slug": "제닉스-stormx-vm3",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      },
+      {
+       "name": "iRiver EQwear-EV3 vertical mouse",
+       "slug": "iriver-eqwear-ev3-vertical-mouse",
+       "rank": 3
+      },
+      {
+       "name": "COX CEM30",
+       "slug": "cox-cem30",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      },
+      {
+       "name": "로이체 RX-800V",
+       "slug": "로이체-rx-800v",
+       "rank": 3
+      },
+      {
+       "name": "로이체 RX-650V",
+       "slug": "로이체-rx-650v",
+       "rank": 4
+      },
+      {
+       "name": "삼성 SM-M1300QB",
+       "slug": "삼성-sm-m1300qb",
+       "rank": 5
+      },
+      {
+       "name": "앱코 WEM60",
+       "slug": "앱코-wem60",
+       "rank": 6
+      },
+      {
+       "name": "앤커 A7852",
+       "slug": "앤커-a7852",
+       "rank": 7
+      },
+      {
+       "name": "삼성 SM-R2200QB",
+       "slug": "삼성-sm-r2200qb",
+       "rank": 8
+      },
+      {
+       "name": "코시 M4003WL",
+       "slug": "코시-m4003wl",
+       "rank": 9
+      },
+      {
+       "name": "키크론 M6",
+       "slug": "키크론-m6",
+       "rank": 10
+      }
+     ]
+    }
+   ]
+  },
+  "kitchen-knife": {
+   "slug": "home-cookware-best-kitchen-knife",
+   "text": "잘 드는 주방칼 브랜드 추천해 줘",
+   "category": "products-home-cookware",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "토지로",
+       "slug": "토지로",
+       "rank": 1
+      },
+      {
+       "name": "Victorinox",
+       "slug": "victorinox-swiss-knife-brand",
+       "rank": 3
+      },
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 5
+      },
+      {
+       "name": "Global",
+       "slug": "global-kitchen-knife-brand",
+       "rank": 7
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "샤이프나이프",
+       "slug": "샤이프나이프",
+       "rank": 3
+      },
+      {
+       "name": "Global",
+       "slug": "global-kitchen-knife-brand",
+       "rank": 4
+      },
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "슌",
+       "slug": "슌",
+       "rank": 1
+      },
+      {
+       "name": "Miyabi",
+       "slug": "miyabi-kitchen-knife-brand",
+       "rank": 3
+      },
+      {
+       "name": "MAC (주방칼)",
+       "slug": "mac-kitchen-knife-brand",
+       "rank": 5
+      },
+      {
+       "name": "토지로",
+       "slug": "토지로",
+       "rank": 7
+      },
+      {
+       "name": "휘스토프",
+       "slug": "휘스토프",
+       "rank": 8
+      },
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 10
+      },
+      {
+       "name": "Victorinox",
+       "slug": "victorinox-swiss-knife-brand",
+       "rank": 12
+      },
+      {
+       "name": "Mercer Culinary",
+       "slug": "mercer-culinary",
+       "rank": 14
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "도루코 마이셰프",
+       "slug": "도루코-마이셰프",
+       "rank": 1
+      },
+      {
+       "name": "키위 (주방칼 브랜드)",
+       "slug": "키위-주방칼-브랜드",
+       "rank": 4
+      },
+      {
+       "name": "루프 (주방칼 브랜드)",
+       "slug": "루프-주방칼-브랜드",
+       "rank": 5
+      },
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 6
+      },
+      {
+       "name": "휘스토프",
+       "slug": "휘스토프",
+       "rank": 10
+      },
+      {
+       "name": "Global",
+       "slug": "global-kitchen-knife-brand",
+       "rank": 12
+      },
+      {
+       "name": "카이",
+       "slug": "카이",
+       "rank": 14
+      },
+      {
+       "name": "슌",
+       "slug": "슌",
+       "rank": 15
+      },
+      {
+       "name": "카이 세키만주",
+       "slug": "카이-세키만주",
+       "rank": 17
+      },
+      {
+       "name": "토지로",
+       "slug": "토지로",
+       "rank": 18
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "카이",
+       "slug": "카이",
+       "rank": 1
+      },
+      {
+       "name": "슌",
+       "slug": "슌",
+       "rank": 2
+      },
+      {
+       "name": "카이 세키만주",
+       "slug": "카이-세키만주",
+       "rank": 3
+      },
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 4
+      },
+      {
+       "name": "휘스토프",
+       "slug": "휘스토프",
+       "rank": 5
+      },
+      {
+       "name": "도루코",
+       "slug": "도루코",
+       "rank": 6
+      },
+      {
+       "name": "마이셰프 (주방칼 브랜드)",
+       "slug": "마이셰프-주방칼-브랜드",
+       "rank": 7
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "샤이프나이프",
+       "slug": "샤이프나이프",
+       "rank": 1
+      },
+      {
+       "name": "Global",
+       "slug": "global-kitchen-knife-brand",
+       "rank": 2
+      },
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  },
+  "spinning-reel": {
+   "slug": "sports-fishing-best-general",
+   "text": "스피닝 릴 추천해 줘",
+   "category": "products-sports-fishing",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "다이와 25 레가리스 LT 3000-CXH",
+       "slug": "다이와-25-레가리스-lt-3000-cxh",
+       "rank": 1
+      },
+      {
+       "name": "Shimano Nasci C3000HG",
+       "slug": "shimano-nasci-c3000hg",
+       "rank": 2
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "핸딩 M1 Pro",
+       "slug": "핸딩-m1-pro",
+       "rank": 1
+      },
+      {
+       "name": "존쿠 레이버 (RAVOR)",
+       "slug": "존쿠-레이버-ravor",
+       "rank": 2
+      },
+      {
+       "name": "다이와 24 레브로스 CS LT",
+       "slug": "다이와-24-레브로스-cs-lt",
+       "rank": 3
+      },
+      {
+       "name": "시마노 세도나",
+       "slug": "시마노-세도나",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "KUNZO HE 시리즈",
+       "slug": "kunzo-he-시리즈",
+       "rank": 1
+      },
+      {
+       "name": "엘마운틴 합사줄 감긴 14볼 스피닝릴",
+       "slug": "엘마운틴-합사줄-감긴-14볼-스피닝릴",
+       "rank": 2
+      },
+      {
+       "name": "KUNZO HE2000",
+       "slug": "kunzo-he2000",
+       "rank": 3
+      },
+      {
+       "name": "Daiwa BG 계열",
+       "slug": "daiwa-bg-계열",
+       "rank": 4
+      },
+      {
+       "name": "Daiwa Regal LT 2500",
+       "slug": "daiwa-regal-lt-2500",
+       "rank": 5
+      },
+      {
+       "name": "Daiwa Crossfire LT",
+       "slug": "daiwa-crossfire-lt-2",
+       "rank": 6
+      },
+      {
+       "name": "윤성보증 시마노 미라벨(22) 2500",
+       "slug": "윤성보증-시마노-미라벨-22-2500",
+       "rank": 7
+      },
+      {
+       "name": "Shimano Stradic FM",
+       "slug": "shimano-stradic-fm-2",
+       "rank": 8
+      },
+      {
+       "name": "시마노 22 스텔라 1000SSPG",
+       "slug": "시마노-22-스텔라-1000sspg",
+       "rank": 9
+      },
+      {
+       "name": "Daiwa Certate HD",
+       "slug": "daiwa-certate-hd-2",
+       "rank": 10
+      },
+      {
+       "name": "Penn Battle IV",
+       "slug": "penn-battle-iv-2",
+       "rank": 11
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "다이와 레가리스 LT",
+       "slug": "다이와-레가리스-lt",
+       "rank": 1
+      },
+      {
+       "name": "시마노 세도나",
+       "slug": "시마노-세도나",
+       "rank": 2
+      },
+      {
+       "name": "시마노 나스키",
+       "slug": "시마노-나스키",
+       "rank": 3
+      },
+      {
+       "name": "시마노 울테그라",
+       "slug": "시마노-울테그라",
+       "rank": 4
+      },
+      {
+       "name": "칼디아",
+       "slug": "칼디아",
+       "rank": 5
+      },
+      {
+       "name": "시마노 반포드 (Shimano Vanford)",
+       "slug": "시마노-반포드-shimano-vanford",
+       "rank": 6
+      },
+      {
+       "name": "Shimano Stradic",
+       "slug": "shimano-stradic",
+       "rank": 7
+      },
+      {
+       "name": "시마노 트윈파워 (Shimano Twin Power)",
+       "slug": "시마노-트윈파워-shimano-twin-power",
+       "rank": 8
+      },
+      {
+       "name": "루비아스",
+       "slug": "루비아스",
+       "rank": 9
+      },
+      {
+       "name": "다이와 에어리티 (AIRITY)",
+       "slug": "다이와-에어리티-airity",
+       "rank": 10
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "다이와 레가리스 LT",
+       "slug": "다이와-레가리스-lt",
+       "rank": 1
+      },
+      {
+       "name": "다이와 24 레브로스 LT6000D-H",
+       "slug": "다이와-24-레브로스-lt6000d-h",
+       "rank": 2
+      },
+      {
+       "name": "시마노 스트라딕 FM",
+       "slug": "시마노-스트라딕-fm",
+       "rank": 3
+      },
+      {
+       "name": "다이와 24 루비아스 LT",
+       "slug": "다이와-24-루비아스-lt",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": true,
+     "kind": "both",
+     "quote": "좌우 겸용 손잡이라 평소 쓰는 손에 맞춰 장착할 수 있어요",
+     "names": [
+      {
+       "name": "한국다이와 23 레브로스 LT 스피닝릴 24년 신형 레브로스 LT 1000",
+       "slug": "한국다이와-23-레브로스-lt-스피닝릴-24년-신형-레브로스-lt-1000",
+       "rank": 1
+      },
+      {
+       "name": "금양 제니스 5000",
+       "slug": "금양-제니스-5000",
+       "rank": 2
+      },
+      {
+       "name": "한국다이와 25 레가리스 LT 2000S-P 에깅 바다 민물 루어 찌낚시 스피닝릴",
+       "slug": "한국다이와-25-레가리스-lt-2000s-p-에깅-바다-민물-루어-찌낚시-스피닝릴",
+       "rank": 3
+      },
+      {
+       "name": "시마노 26 스피닝릴 윤성 미라벨",
+       "slug": "시마노-26-스피닝릴-윤성-미라벨",
+       "rank": 4
+      },
+      {
+       "name": "한국다이와 신형 26 프림스 LT",
+       "slug": "한국다이와-신형-26-프림스-lt",
+       "rank": 5
+      },
+      {
+       "name": "시마노 25 울테그라 C3000HG",
+       "slug": "시마노-25-울테그라-c3000hg",
+       "rank": 6
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

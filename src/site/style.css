@@ -106,3 +106,4 @@ html:not([data-hand=right]) .r{display:none}html[data-hand=right] .l{display:non
  .rest{columns:3}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.more summary{cursor:pointer;font-weight:800;font-size:18px;min-height:48px;padding:12px 0;border-top:2px solid var(--ink);text-decoration:underline;text-underline-offset:4px}
