@@ -160,7 +160,9 @@
     "왼손용 펜촉 찾기",
     "라미 펜촉 LH"
    ]
-  ]
+  ],
+  "head": "에는 <b>왼손용 펜촉이 있어요.</b>",
+  "say": "왼손용 펜촉이 따로 있어요"
  },
  {
   "group": "pen",
@@ -186,11 +188,11 @@
   ],
   "status": "try",
   "buy_name": "플래티넘 프레피 EF",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.gouletpens.com/blogs/fountain-pen-blog/fountain-pens-for-lefties",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "왼손 전용은 아니에요. 만년필 가게 굴레가 글씨 옆이나 위에서 손을 두는 왼손잡이에게 가는 촉(EF)을 권해요."
+  "note": "왼손 전용은 아니에요. 미국 만년필 가게 굴레가 글씨 옆이나 위에서 손을 두는 왼손잡이에게 가는 촉(EF)을 권해요."
  },
  {
   "group": "pen",
@@ -201,11 +203,11 @@
   ],
   "status": "try",
   "buy_name": "트위스비 에코",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.gouletpens.com/blogs/fountain-pen-blog/fountain-pens-for-lefties",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "왼손 전용은 아니에요. 만년필 가게 굴레가 글씨 아래에 손을 두고 쓰는 왼손잡이에게 권해요."
+  "note": "왼손 전용은 아니에요. 미국 만년필 가게 굴레가 글씨 아래에 손을 두고 쓰는 왼손잡이에게 권해요."
  },
  {
   "group": "pen",
@@ -243,13 +245,13 @@
    "m200",
    "pelikan m200"
   ],
-  "status": "unknown",
-  "buy_name": null,
-  "kr": null,
-  "evidence_url": null,
-  "source_kind": "none",
+  "status": "try",
+  "buy_name": "펠리칸 M200",
+  "kr": false,
+  "evidence_url": "https://www.gouletpens.com/blogs/fountain-pen-blog/fountain-pens-for-lefties",
+  "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "왼손용 촉을 찾지 못했어요."
+  "note": "왼손 전용은 아니에요. 미국 만년필 가게 굴레가 글씨 아래에 손을 두고 쓰는 왼손잡이에게 권해요."
  },
  {
   "group": "guitar",
@@ -483,7 +485,8 @@
    "max-d",
    "optm x",
    "optm ls"
-  ]
+  ],
+  "say": "MAX-K에 좌타용이 나와요. 국내에서 파는지는 확인하지 못했어요"
  },
  {
   "group": "driver",
@@ -552,11 +555,13 @@
   ],
   "status": "both",
   "buy_name": "시마노 세도나",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.als.com/shimano-sedona-fj-hg-spinning-reel-10601756/p",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FJ 모델로 확인했으니 다른 해 모델이면 물어보세요."
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FJ 모델로 확인했으니 다른 해 모델이면 물어보세요.",
+  "say": "해외 모델은 핸들을 좌우로 바꿔 끼울 수 있어요",
+  "head": "는 해외 모델에서 <b>핸들 좌우 교체</b>를 확인했어요."
  },
  {
   "group": "reel",
@@ -568,11 +573,13 @@
   ],
   "status": "both",
   "buy_name": "시마노 나스키",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.tackledirect.com/shimano-nasci-fc-spinning-reels.html",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FC 모델로 확인했으니 다른 해 모델이면 물어보세요."
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FC 모델로 확인했으니 다른 해 모델이면 물어보세요.",
+  "say": "해외 모델은 핸들을 좌우로 바꿔 끼울 수 있어요",
+  "head": "는 해외 모델에서 <b>핸들 좌우 교체</b>를 확인했어요."
  },
  {
   "group": "reel",
@@ -584,11 +591,13 @@
   ],
   "status": "both",
   "buy_name": "시마노 울테그라",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.tacklewarehouse.com/Shimano_Ultegra_FD_Spinning_Reels/descpage-SUFD.html",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FD 모델로 확인했으니 다른 해 모델이면 물어보세요."
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FD 모델로 확인했으니 다른 해 모델이면 물어보세요.",
+  "say": "해외 모델은 핸들을 좌우로 바꿔 끼울 수 있어요",
+  "head": "는 해외 모델에서 <b>핸들 좌우 교체</b>를 확인했어요."
  },
  {
   "group": "reel",
@@ -599,11 +608,13 @@
   ],
   "status": "both",
   "buy_name": "다이와 레가리스 LT",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.tacklewarehouse.com/Daiwa_Legalis_LT_Spinning_Reels/descpage-LEGLT.html",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. 해외에서 파는 LT 모델로 확인했으니 국내 신형이면 물어보세요."
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. 해외에서 파는 LT 모델로 확인했으니 국내 신형이면 물어보세요.",
+  "say": "해외 모델은 핸들을 좌우로 바꿔 끼울 수 있어요",
+  "head": "는 해외 모델에서 <b>핸들 좌우 교체</b>를 확인했어요."
  },
  {
   "group": "knife",
@@ -615,44 +626,44 @@
   ],
   "status": "both",
   "buy_name": "빅토리녹스 피브록스",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.victorinox.com/en-GB/Swiss-Classic-vs-Fibrox/cms/swiss-classic-vs-fibrox/",
   "source_kind": "maker",
   "checked": "2026-12-29",
-  "note": "스위스 클래식과 피브록스는 어느 손으로든 쓴다고 제조사가 적었어요. 톱니 칼은 따로 물어보세요."
+  "note": "스위스 클래식과 피브록스는 어느 손으로든 쓴다고 제조사가 적었어요. 톱니 칼은 따로 물어보세요.",
+  "say": "스위스 클래식과 피브록스는 어느 손으로든 쓸 수 있어요"
  },
  {
   "group": "knife",
-  "name": "글로벌 양날 칼",
+  "name": "글로벌",
   "aliases": [
    "global",
    "글로벌"
   ],
   "status": "both",
   "buy_name": "글로벌 G-2",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://www.yoshikin.co.jp/2995/",
   "source_kind": "maker",
   "checked": "2026-12-29",
   "note": "대부분 양날이라 누구나 쓴다고 제조사가 답했어요. 외날인 데바와 야나기바는 왼손용을 따로 사야 해요.",
-  "say": "양날이면 어느 손으로든 쓸 수 있어요"
+  "say": "양날이면 어느 손으로든 쓸 수 있어요",
+  "head": "은 <b>양날이면</b> 어느 손으로든 쓸 수 있어요."
  },
  {
   "group": "knife",
-  "name": "슌 클래식",
+  "name": "슌",
   "aliases": [
-   "shun classic",
    "shun",
-   "슌",
    "旬"
   ],
   "status": "try",
   "buy_name": "슌 클래식",
-  "kr": null,
+  "kr": false,
   "evidence_url": "https://shun.kaiusa.com/faq",
   "source_kind": "maker",
   "checked": "2026-12-29",
-  "note": "손잡이가 D자라 오른손 기준이에요. 제조사는 왼손잡이도 많이들 잘 쓴다고 답하면서, 먼저 쥐어 보라고 권해요."
+  "note": "슌 클래식은 손잡이가 D자라 오른손 기준이에요. 제조사는 왼손잡이도 많이들 잘 쓴다고 답하면서, 먼저 쥐어 보라고 권해요."
  },
  {
   "group": "knife",
@@ -715,10 +726,12 @@
   ],
   "status": "both",
   "buy_name": "다이와 크로스파이어 LT",
-  "kr": null,
+  "kr": false,
   "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. 해외에서 파는 모델로 확인했으니 국내 신형이면 물어보세요.",
   "evidence_url": "https://www.tacklewarehouse.com/Daiwa_Crossfire_LT_Spinning_Reels/descpage-DCSR.html",
   "source_kind": "retailer",
-  "checked": "2026-12-29"
+  "checked": "2026-12-29",
+  "say": "해외 모델은 핸들을 좌우로 바꿔 끼울 수 있어요",
+  "head": "는 해외 모델에서 <b>핸들 좌우 교체</b>를 확인했어요."
  }
 ]

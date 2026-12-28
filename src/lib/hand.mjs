@@ -25,6 +25,7 @@ const FOR_BOTH = [
 
 export function splitSentences(text) {
   return String(text || '')
+    .replace(/\s*[([]출처[^)\]]*[)\]]/g, '')
     .replace(/\r/g, '')
     .split(/(?<=[.!?。])\s+|(?<=[요다])\.\s*|\n+/)
     .map((s) => s.replace(/\*\*|__|^[\s>#*\-•|]+|\s+/g, (m) => (/^\s+$/.test(m) ? ' ' : '')).trim())
