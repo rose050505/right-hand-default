@@ -1,0 +1,38 @@
+name: weekly
+on:
+  schedule:
+    - cron: '20 3 * * 1'   # 월 12:20 KST. 일요일 측정이 끝난 뒤
+    - cron: '20 3 * * 2'   # 월요일에 아직 끝나지 않았을 때를 위해 한 번 더
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - name: 새 주 자료 받기
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env: { GENRANK_API_KEY: '${{ secrets.GENRANK_API_KEY }}' }
+        run: npm run fetch
+      - name: 자료 남기기
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data && (git diff --cached --quiet || (git commit -m '새 측정 주 자료' && git push))
+      - uses: actions/configure-pages@v5
+        id: p
+      - run: sudo apt-get install -y fonts-noto-cjk && npm run build && npm run og
+        env: { SITE_URL: '${{ steps.p.outputs.base_url }}', REPO_URL: 'https://github.com/${{ github.repository }}' }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - uses: actions/deploy-pages@v4
+        id: d

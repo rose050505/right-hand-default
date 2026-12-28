@@ -1,0 +1,18 @@
+{
+  "name": "right-hand-default",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "오른손 기준: AI가 추천한 물건이 왼손에도 맞는지 GenRank.com 답 원문에서 찾아 주는 웹",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "build:fake": "node scripts/make-fixtures.mjs && node scripts/build.mjs --fake",
+    "og": "node scripts/og.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

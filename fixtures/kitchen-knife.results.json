@@ -1,0 +1,274 @@
+{
+ "_fake": true,
+ "question": {
+  "id": "fake-kitchen-knife",
+  "slug": "home-cookware-best-kitchen-knife",
+  "text": "주방칼 추천해 줘 (가짜 질문)",
+  "status": "active",
+  "intent": "best",
+  "categories": [
+   "fake"
+  ]
+ },
+ "week_start": "2000-01-09",
+ "methodology_version": "fake",
+ "models": [
+  {
+   "model_id": "fake/model-1",
+   "name": "ChatGPT",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-2",
+   "name": "네이버 AI 브리핑",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-3",
+   "name": "Claude",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-4",
+   "name": "Gemini",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-5",
+   "name": "구글 AI 개요",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-6",
+   "name": "네이버 AI탭",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "fake/model-1",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 즈윌링, 휘스토프, Victorinox 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-즈윌링",
+     "slug": "fake-즈윌링",
+     "name": "즈윌링",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-휘스토프",
+     "slug": "fake-휘스토프",
+     "name": "휘스토프",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-Victorinox",
+     "slug": "fake-Victorinox",
+     "name": "Victorinox",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-2",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 즈윌링, 휘스토프, 슌 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-즈윌링",
+     "slug": "fake-즈윌링",
+     "name": "즈윌링",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-휘스토프",
+     "slug": "fake-휘스토프",
+     "name": "휘스토프",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-슌",
+     "slug": "fake-슌",
+     "name": "슌",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-3",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 즈윌링, Global, 슌 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-즈윌링",
+     "slug": "fake-즈윌링",
+     "name": "즈윌링",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-Global",
+     "slug": "fake-Global",
+     "name": "Global",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-슌",
+     "slug": "fake-슌",
+     "name": "슌",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-4",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. Global, 슌, Victorinox 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-Global",
+     "slug": "fake-Global",
+     "name": "Global",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-슌",
+     "slug": "fake-슌",
+     "name": "슌",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-Victorinox",
+     "slug": "fake-Victorinox",
+     "name": "Victorinox",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-5",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. Global, 휘스토프, Victorinox 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-Global",
+     "slug": "fake-Global",
+     "name": "Global",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-휘스토프",
+     "slug": "fake-휘스토프",
+     "name": "휘스토프",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-Victorinox",
+     "slug": "fake-Victorinox",
+     "name": "Victorinox",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-6",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 즈윌링, 휘스토프, Victorinox 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-즈윌링",
+     "slug": "fake-즈윌링",
+     "name": "즈윌링",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-휘스토프",
+     "slug": "fake-휘스토프",
+     "name": "휘스토프",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-Victorinox",
+     "slug": "fake-Victorinox",
+     "name": "Victorinox",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2000-01-09",
+  "to_week": "2000-01-09",
+  "cells": []
+ },
+ "entities": [],
+ "meta": {
+  "generated_at": "2000-01-09T03:00:00Z"
+ }
+}

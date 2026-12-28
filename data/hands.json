@@ -1,0 +1,3 @@
+[{"group":"mouse","name":"로지텍 Lift","aliases":["lift"],"status":"left_model","buy_name":"로지텍 Lift 왼손용","evidence_url":"https://example.com","source_kind":"maker","checked":"2026-12-29","note":"임시"},
+{"group":"mouse","name":"로지텍 MX Vertical","aliases":["mx vertical"],"status":"unknown","buy_name":null,"evidence_url":null,"source_kind":"none","checked":"2026-12-29","note":"임시"},
+{"group":"pen","name":"라미 사파리","aliases":["사파리"],"status":"left_model","buy_name":"라미 사파리 LH 닙","evidence_url":"https://example.com","source_kind":"maker","checked":"2026-12-29","note":"임시"}]

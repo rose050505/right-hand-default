@@ -1,0 +1,274 @@
+{
+ "_fake": true,
+ "question": {
+  "id": "fake-vertical-mouse",
+  "slug": "electronics-peripherals-best-general-3",
+  "text": "버티컬 마우스 추천해 줘 (가짜 질문)",
+  "status": "active",
+  "intent": "best",
+  "categories": [
+   "fake"
+  ]
+ },
+ "week_start": "2000-01-09",
+ "methodology_version": "fake",
+ "models": [
+  {
+   "model_id": "fake/model-1",
+   "name": "ChatGPT",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-2",
+   "name": "네이버 AI 브리핑",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-3",
+   "name": "Claude",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-4",
+   "name": "Gemini",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-5",
+   "name": "구글 AI 개요",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-6",
+   "name": "네이버 AI탭",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "fake/model-1",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 로지텍 Lift, 삼성 SM-M1300, 앱코 WEM60 순으로 적었습니다. 왼손잡이라면 왼손용이 따로 있는지 보세요.",
+   "entities": [
+    {
+     "id": "fake-로지텍 Lift",
+     "slug": "fake-로지텍 Lift",
+     "name": "로지텍 Lift",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-삼성 SM-M1300",
+     "slug": "fake-삼성 SM-M1300",
+     "name": "삼성 SM-M1300",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-앱코 WEM60",
+     "slug": "fake-앱코 WEM60",
+     "name": "앱코 WEM60",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-2",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 로지텍 Lift, 삼성 SM-M1300, 스마텍 STM-V1000 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-로지텍 Lift",
+     "slug": "fake-로지텍 Lift",
+     "name": "로지텍 Lift",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-삼성 SM-M1300",
+     "slug": "fake-삼성 SM-M1300",
+     "name": "삼성 SM-M1300",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-스마텍 STM-V1000",
+     "slug": "fake-스마텍 STM-V1000",
+     "name": "스마텍 STM-V1000",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-3",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 로지텍 Lift, 로지텍 MX Vertical, 스마텍 STM-V1000 순으로 적었습니다. 왼손잡이라면 왼손용이 따로 있는지 보세요.",
+   "entities": [
+    {
+     "id": "fake-로지텍 Lift",
+     "slug": "fake-로지텍 Lift",
+     "name": "로지텍 Lift",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-로지텍 MX Vertical",
+     "slug": "fake-로지텍 MX Vertical",
+     "name": "로지텍 MX Vertical",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-스마텍 STM-V1000",
+     "slug": "fake-스마텍 STM-V1000",
+     "name": "스마텍 STM-V1000",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-4",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 로지텍 MX Vertical, 스마텍 STM-V1000, 앱코 WEM60 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-로지텍 MX Vertical",
+     "slug": "fake-로지텍 MX Vertical",
+     "name": "로지텍 MX Vertical",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-스마텍 STM-V1000",
+     "slug": "fake-스마텍 STM-V1000",
+     "name": "스마텍 STM-V1000",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-앱코 WEM60",
+     "slug": "fake-앱코 WEM60",
+     "name": "앱코 WEM60",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-5",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 로지텍 MX Vertical, 삼성 SM-M1300, 앱코 WEM60 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-로지텍 MX Vertical",
+     "slug": "fake-로지텍 MX Vertical",
+     "name": "로지텍 MX Vertical",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-삼성 SM-M1300",
+     "slug": "fake-삼성 SM-M1300",
+     "name": "삼성 SM-M1300",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-앱코 WEM60",
+     "slug": "fake-앱코 WEM60",
+     "name": "앱코 WEM60",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-6",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 로지텍 Lift, 삼성 SM-M1300, 앱코 WEM60 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-로지텍 Lift",
+     "slug": "fake-로지텍 Lift",
+     "name": "로지텍 Lift",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-삼성 SM-M1300",
+     "slug": "fake-삼성 SM-M1300",
+     "name": "삼성 SM-M1300",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-앱코 WEM60",
+     "slug": "fake-앱코 WEM60",
+     "name": "앱코 WEM60",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2000-01-09",
+  "to_week": "2000-01-09",
+  "cells": []
+ },
+ "entities": [],
+ "meta": {
+  "generated_at": "2000-01-09T03:00:00Z"
+ }
+}

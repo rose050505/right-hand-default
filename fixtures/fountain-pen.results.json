@@ -1,0 +1,274 @@
+{
+ "_fake": true,
+ "question": {
+  "id": "fake-fountain-pen",
+  "slug": "office-pens-best-general-2",
+  "text": "만년필 추천해 줘 (가짜 질문)",
+  "status": "active",
+  "intent": "best",
+  "categories": [
+   "fake"
+  ]
+ },
+ "week_start": "2000-01-09",
+ "methodology_version": "fake",
+ "models": [
+  {
+   "model_id": "fake/model-1",
+   "name": "ChatGPT",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-2",
+   "name": "네이버 AI 브리핑",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-3",
+   "name": "Claude",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-4",
+   "name": "Gemini",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-5",
+   "name": "구글 AI 개요",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  },
+  {
+   "model_id": "fake/model-6",
+   "name": "네이버 AI탭",
+   "provider": "fake",
+   "weight": 0,
+   "web_search": true,
+   "collection": "api"
+  }
+ ],
+ "responses": [
+  {
+   "model_id": "fake/model-1",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 파이롯트 카쿠노, 라미 사파리, 진하오 82 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-파이롯트 카쿠노",
+     "slug": "fake-파이롯트 카쿠노",
+     "name": "파이롯트 카쿠노",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-라미 사파리",
+     "slug": "fake-라미 사파리",
+     "name": "라미 사파리",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-진하오 82",
+     "slug": "fake-진하오 82",
+     "name": "진하오 82",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-2",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 파이롯트 카쿠노, 라미 사파리, 트위스비 에코 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-파이롯트 카쿠노",
+     "slug": "fake-파이롯트 카쿠노",
+     "name": "파이롯트 카쿠노",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-라미 사파리",
+     "slug": "fake-라미 사파리",
+     "name": "라미 사파리",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-트위스비 에코",
+     "slug": "fake-트위스비 에코",
+     "name": "트위스비 에코",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-3",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 파이롯트 카쿠노, 플래티넘 프레피, 트위스비 에코 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-파이롯트 카쿠노",
+     "slug": "fake-파이롯트 카쿠노",
+     "name": "파이롯트 카쿠노",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-플래티넘 프레피",
+     "slug": "fake-플래티넘 프레피",
+     "name": "플래티넘 프레피",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-트위스비 에코",
+     "slug": "fake-트위스비 에코",
+     "name": "트위스비 에코",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-4",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 플래티넘 프레피, 트위스비 에코, 진하오 82 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-플래티넘 프레피",
+     "slug": "fake-플래티넘 프레피",
+     "name": "플래티넘 프레피",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-트위스비 에코",
+     "slug": "fake-트위스비 에코",
+     "name": "트위스비 에코",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-진하오 82",
+     "slug": "fake-진하오 82",
+     "name": "진하오 82",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-5",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 플래티넘 프레피, 라미 사파리, 진하오 82 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-플래티넘 프레피",
+     "slug": "fake-플래티넘 프레피",
+     "name": "플래티넘 프레피",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-라미 사파리",
+     "slug": "fake-라미 사파리",
+     "name": "라미 사파리",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-진하오 82",
+     "slug": "fake-진하오 82",
+     "name": "진하오 82",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  },
+  {
+   "model_id": "fake/model-6",
+   "measured_at": "2000-01-09T03:00:00Z",
+   "week_start": "2000-01-09",
+   "route": "direct",
+   "search_location": null,
+   "response_text": "가짜 답입니다. 파이롯트 카쿠노, 라미 사파리, 진하오 82 순으로 적었습니다. 값과 무게를 견주어 고르세요.",
+   "entities": [
+    {
+     "id": "fake-파이롯트 카쿠노",
+     "slug": "fake-파이롯트 카쿠노",
+     "name": "파이롯트 카쿠노",
+     "rank": 1,
+     "role": "answer"
+    },
+    {
+     "id": "fake-라미 사파리",
+     "slug": "fake-라미 사파리",
+     "name": "라미 사파리",
+     "rank": 2,
+     "role": "answer"
+    },
+    {
+     "id": "fake-진하오 82",
+     "slug": "fake-진하오 82",
+     "name": "진하오 82",
+     "rank": 3,
+     "role": "answer"
+    }
+   ],
+   "citations": [],
+   "status": "ok"
+  }
+ ],
+ "cells_4w": {
+  "from_week": "2000-01-09",
+  "to_week": "2000-01-09",
+  "cells": []
+ },
+ "entities": [],
+ "meta": {
+  "generated_at": "2000-01-09T03:00:00Z"
+ }
+}

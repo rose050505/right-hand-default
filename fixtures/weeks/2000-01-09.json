@@ -1,0 +1,903 @@
+{
+ "week": "2000-01-09",
+ "fake": true,
+ "source": "가짜 응답",
+ "tools": {
+  "fountain-pen": {
+   "slug": "office-pens-best-general-2",
+   "text": "만년필 추천해 줘 (가짜 질문)",
+   "category": "fake",
+   "week": "2000-01-09",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "파이롯트 카쿠노",
+       "slug": "fake-파이롯트 카쿠노",
+       "rank": 1
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "fake-라미 사파리",
+       "rank": 2
+      },
+      {
+       "name": "진하오 82",
+       "slug": "fake-진하오 82",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "파이롯트 카쿠노",
+       "slug": "fake-파이롯트 카쿠노",
+       "rank": 1
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "fake-라미 사파리",
+       "rank": 2
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "fake-트위스비 에코",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "파이롯트 카쿠노",
+       "slug": "fake-파이롯트 카쿠노",
+       "rank": 1
+      },
+      {
+       "name": "플래티넘 프레피",
+       "slug": "fake-플래티넘 프레피",
+       "rank": 2
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "fake-트위스비 에코",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "플래티넘 프레피",
+       "slug": "fake-플래티넘 프레피",
+       "rank": 1
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "fake-트위스비 에코",
+       "rank": 2
+      },
+      {
+       "name": "진하오 82",
+       "slug": "fake-진하오 82",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "플래티넘 프레피",
+       "slug": "fake-플래티넘 프레피",
+       "rank": 1
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "fake-라미 사파리",
+       "rank": 2
+      },
+      {
+       "name": "진하오 82",
+       "slug": "fake-진하오 82",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "파이롯트 카쿠노",
+       "slug": "fake-파이롯트 카쿠노",
+       "rank": 1
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "fake-라미 사파리",
+       "rank": 2
+      },
+      {
+       "name": "진하오 82",
+       "slug": "fake-진하오 82",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  },
+  "acoustic-guitar": {
+   "slug": "music-best-general-4",
+   "text": "통기타 추천해 줘 (가짜 질문)",
+   "category": "fake",
+   "week": "2000-01-09",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Cort AD810",
+       "slug": "fake-Cort AD810",
+       "rank": 1
+      },
+      {
+       "name": "고퍼우드 G110",
+       "slug": "fake-고퍼우드 G110",
+       "rank": 2
+      },
+      {
+       "name": "헥스 F100",
+       "slug": "fake-헥스 F100",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Cort AD810",
+       "slug": "fake-Cort AD810",
+       "rank": 1
+      },
+      {
+       "name": "고퍼우드 G110",
+       "slug": "fake-고퍼우드 G110",
+       "rank": 2
+      },
+      {
+       "name": "콜트 어스 100",
+       "slug": "fake-콜트 어스 100",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Cort AD810",
+       "slug": "fake-Cort AD810",
+       "rank": 1
+      },
+      {
+       "name": "Yamaha F310",
+       "slug": "fake-Yamaha F310",
+       "rank": 2
+      },
+      {
+       "name": "콜트 어스 100",
+       "slug": "fake-콜트 어스 100",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Yamaha F310",
+       "slug": "fake-Yamaha F310",
+       "rank": 1
+      },
+      {
+       "name": "콜트 어스 100",
+       "slug": "fake-콜트 어스 100",
+       "rank": 2
+      },
+      {
+       "name": "헥스 F100",
+       "slug": "fake-헥스 F100",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Yamaha F310",
+       "slug": "fake-Yamaha F310",
+       "rank": 1
+      },
+      {
+       "name": "고퍼우드 G110",
+       "slug": "fake-고퍼우드 G110",
+       "rank": 2
+      },
+      {
+       "name": "헥스 F100",
+       "slug": "fake-헥스 F100",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Cort AD810",
+       "slug": "fake-Cort AD810",
+       "rank": 1
+      },
+      {
+       "name": "고퍼우드 G110",
+       "slug": "fake-고퍼우드 G110",
+       "rank": 2
+      },
+      {
+       "name": "헥스 F100",
+       "slug": "fake-헥스 F100",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  },
+  "golf-driver": {
+   "slug": "sports-golf-best-general-2",
+   "text": "골프 드라이버 추천해 줘 (가짜 질문)",
+   "category": "fake",
+   "week": "2000-01-09",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "fake-테일러메이드 Qi4D",
+       "rank": 1
+      },
+      {
+       "name": "캘러웨이 퀀텀 맥스",
+       "slug": "fake-캘러웨이 퀀텀 맥스",
+       "rank": 2
+      },
+      {
+       "name": "스릭슨 ZXi Max",
+       "slug": "fake-스릭슨 ZXi Max",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "fake-테일러메이드 Qi4D",
+       "rank": 1
+      },
+      {
+       "name": "캘러웨이 퀀텀 맥스",
+       "slug": "fake-캘러웨이 퀀텀 맥스",
+       "rank": 2
+      },
+      {
+       "name": "코브라 OPTM",
+       "slug": "fake-코브라 OPTM",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "fake-테일러메이드 Qi4D",
+       "rank": 1
+      },
+      {
+       "name": "핑 G440 K",
+       "slug": "fake-핑 G440 K",
+       "rank": 2
+      },
+      {
+       "name": "코브라 OPTM",
+       "slug": "fake-코브라 OPTM",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "핑 G440 K",
+       "slug": "fake-핑 G440 K",
+       "rank": 1
+      },
+      {
+       "name": "코브라 OPTM",
+       "slug": "fake-코브라 OPTM",
+       "rank": 2
+      },
+      {
+       "name": "스릭슨 ZXi Max",
+       "slug": "fake-스릭슨 ZXi Max",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "핑 G440 K",
+       "slug": "fake-핑 G440 K",
+       "rank": 1
+      },
+      {
+       "name": "캘러웨이 퀀텀 맥스",
+       "slug": "fake-캘러웨이 퀀텀 맥스",
+       "rank": 2
+      },
+      {
+       "name": "스릭슨 ZXi Max",
+       "slug": "fake-스릭슨 ZXi Max",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": false,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": []
+    }
+   ]
+  },
+  "vertical-mouse": {
+   "slug": "electronics-peripherals-best-general-3",
+   "text": "버티컬 마우스 추천해 줘 (가짜 질문)",
+   "category": "fake",
+   "week": "2000-01-09",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": true,
+     "kind": "left",
+     "quote": "왼손잡이라면 왼손용이 따로 있는지 보세요",
+     "names": [
+      {
+       "name": "로지텍 Lift",
+       "slug": "fake-로지텍 Lift",
+       "rank": 1
+      },
+      {
+       "name": "삼성 SM-M1300",
+       "slug": "fake-삼성 SM-M1300",
+       "rank": 2
+      },
+      {
+       "name": "앱코 WEM60",
+       "slug": "fake-앱코 WEM60",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "로지텍 Lift",
+       "slug": "fake-로지텍 Lift",
+       "rank": 1
+      },
+      {
+       "name": "삼성 SM-M1300",
+       "slug": "fake-삼성 SM-M1300",
+       "rank": 2
+      },
+      {
+       "name": "스마텍 STM-V1000",
+       "slug": "fake-스마텍 STM-V1000",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": true,
+     "kind": "left",
+     "quote": "왼손잡이라면 왼손용이 따로 있는지 보세요",
+     "names": [
+      {
+       "name": "로지텍 Lift",
+       "slug": "fake-로지텍 Lift",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "fake-로지텍 MX Vertical",
+       "rank": 2
+      },
+      {
+       "name": "스마텍 STM-V1000",
+       "slug": "fake-스마텍 STM-V1000",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "fake-로지텍 MX Vertical",
+       "rank": 1
+      },
+      {
+       "name": "스마텍 STM-V1000",
+       "slug": "fake-스마텍 STM-V1000",
+       "rank": 2
+      },
+      {
+       "name": "앱코 WEM60",
+       "slug": "fake-앱코 WEM60",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "fake-로지텍 MX Vertical",
+       "rank": 1
+      },
+      {
+       "name": "삼성 SM-M1300",
+       "slug": "fake-삼성 SM-M1300",
+       "rank": 2
+      },
+      {
+       "name": "앱코 WEM60",
+       "slug": "fake-앱코 WEM60",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "로지텍 Lift",
+       "slug": "fake-로지텍 Lift",
+       "rank": 1
+      },
+      {
+       "name": "삼성 SM-M1300",
+       "slug": "fake-삼성 SM-M1300",
+       "rank": 2
+      },
+      {
+       "name": "앱코 WEM60",
+       "slug": "fake-앱코 WEM60",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  },
+  "kitchen-knife": {
+   "slug": "home-cookware-best-kitchen-knife",
+   "text": "주방칼 추천해 줘 (가짜 질문)",
+   "category": "fake",
+   "week": "2000-01-09",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "즈윌링",
+       "slug": "fake-즈윌링",
+       "rank": 1
+      },
+      {
+       "name": "휘스토프",
+       "slug": "fake-휘스토프",
+       "rank": 2
+      },
+      {
+       "name": "Victorinox",
+       "slug": "fake-Victorinox",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "즈윌링",
+       "slug": "fake-즈윌링",
+       "rank": 1
+      },
+      {
+       "name": "휘스토프",
+       "slug": "fake-휘스토프",
+       "rank": 2
+      },
+      {
+       "name": "슌",
+       "slug": "fake-슌",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "즈윌링",
+       "slug": "fake-즈윌링",
+       "rank": 1
+      },
+      {
+       "name": "Global",
+       "slug": "fake-Global",
+       "rank": 2
+      },
+      {
+       "name": "슌",
+       "slug": "fake-슌",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Global",
+       "slug": "fake-Global",
+       "rank": 1
+      },
+      {
+       "name": "슌",
+       "slug": "fake-슌",
+       "rank": 2
+      },
+      {
+       "name": "Victorinox",
+       "slug": "fake-Victorinox",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Global",
+       "slug": "fake-Global",
+       "rank": 1
+      },
+      {
+       "name": "휘스토프",
+       "slug": "fake-휘스토프",
+       "rank": 2
+      },
+      {
+       "name": "Victorinox",
+       "slug": "fake-Victorinox",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "즈윌링",
+       "slug": "fake-즈윌링",
+       "rank": 1
+      },
+      {
+       "name": "휘스토프",
+       "slug": "fake-휘스토프",
+       "rank": 2
+      },
+      {
+       "name": "Victorinox",
+       "slug": "fake-Victorinox",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  },
+  "spinning-reel": {
+   "slug": "sports-fishing-best-general",
+   "text": "스피닝 릴 추천해 줘 (가짜 질문)",
+   "category": "fake",
+   "week": "2000-01-09",
+   "answers": [
+    {
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "시마노 세도나",
+       "slug": "fake-시마노 세도나",
+       "rank": 1
+      },
+      {
+       "name": "다이와 레가리스 LT",
+       "slug": "fake-다이와 레가리스 LT",
+       "rank": 2
+      },
+      {
+       "name": "가짜 상표 릴",
+       "slug": "fake-가짜 상표 릴",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "시마노 세도나",
+       "slug": "fake-시마노 세도나",
+       "rank": 1
+      },
+      {
+       "name": "다이와 레가리스 LT",
+       "slug": "fake-다이와 레가리스 LT",
+       "rank": 2
+      },
+      {
+       "name": "시마노 울테그라",
+       "slug": "fake-시마노 울테그라",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "시마노 세도나",
+       "slug": "fake-시마노 세도나",
+       "rank": 1
+      },
+      {
+       "name": "시마노 나스키",
+       "slug": "fake-시마노 나스키",
+       "rank": 2
+      },
+      {
+       "name": "시마노 울테그라",
+       "slug": "fake-시마노 울테그라",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Gemini",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "시마노 나스키",
+       "slug": "fake-시마노 나스키",
+       "rank": 1
+      },
+      {
+       "name": "시마노 울테그라",
+       "slug": "fake-시마노 울테그라",
+       "rank": 2
+      },
+      {
+       "name": "가짜 상표 릴",
+       "slug": "fake-가짜 상표 릴",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "구글 AI 개요",
+     "ok": true,
+     "says": true,
+     "kind": "left",
+     "quote": "왼손잡이라면 왼손용이 따로 있는지 보세요",
+     "names": [
+      {
+       "name": "시마노 나스키",
+       "slug": "fake-시마노 나스키",
+       "rank": 1
+      },
+      {
+       "name": "다이와 레가리스 LT",
+       "slug": "fake-다이와 레가리스 LT",
+       "rank": 2
+      },
+      {
+       "name": "가짜 상표 릴",
+       "slug": "fake-가짜 상표 릴",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI탭",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "시마노 세도나",
+       "slug": "fake-시마노 세도나",
+       "rank": 1
+      },
+      {
+       "name": "다이와 레가리스 LT",
+       "slug": "fake-다이와 레가리스 LT",
+       "rank": 2
+      },
+      {
+       "name": "가짜 상표 릴",
+       "slug": "fake-가짜 상표 릴",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

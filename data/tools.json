@@ -1,0 +1,14 @@
+[
+  { "id": "fountain-pen", "group": "pen", "label": "만년필", "slug": "office-pens-best-general-2", "art": "pen",
+    "why": "왼손은 펜촉을 당기지 않고 밀어 씁니다. 방금 쓴 글씨 위로 손이 지나갑니다." },
+  { "id": "acoustic-guitar", "group": "guitar", "label": "통기타", "slug": "music-best-general-4", "art": "guitar",
+    "why": "왼손잡이용은 줄 순서와 안쪽 버팀목이 반대입니다. 줄만 거꾸로 끼우면 소리가 달라집니다." },
+  { "id": "golf-driver", "group": "driver", "label": "골프 드라이버", "slug": "sports-golf-best-general-2", "art": "driver",
+    "why": "공을 치는 면이 반대쪽에 있어야 합니다. 오른손용으로는 칠 수 없습니다." },
+  { "id": "vertical-mouse", "group": "mouse", "label": "버티컬 마우스", "slug": "electronics-peripherals-best-general-3", "art": "mouse",
+    "why": "손을 세워 쥐는 모양이라 반대 손으로는 단추가 손바닥 쪽에 옵니다." },
+  { "id": "kitchen-knife", "group": "knife", "label": "주방칼", "slug": "home-cookware-best-kitchen-knife", "art": "knife",
+    "why": "한쪽만 간 외날 칼은 왼손으로 썰면 날이 안쪽으로 말려 들어갑니다. 양날은 괜찮습니다." },
+  { "id": "spinning-reel", "group": "reel", "label": "스피닝 릴", "slug": "sports-fishing-best-general", "art": "reel",
+    "why": "낚싯대를 드는 손이 바뀌면 손잡이도 반대쪽에 있어야 합니다." }
+]
