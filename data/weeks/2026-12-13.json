@@ -10,7 +10,65 @@
    "week": "2026-12-13",
    "answers": [
     {
-     "model": "Claude Haiku 5.5",
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "파이롯트 카쿠노 F촉",
+       "slug": "파이롯트-카쿠노-f촉-2",
+       "rank": 1
+      },
+      {
+       "name": "플래티넘 프레피",
+       "slug": "플래티넘-프레피",
+       "rank": 2
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "라미-사파리",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "플래티넘 프레피",
+       "slug": "플래티넘-프레피",
+       "rank": 1
+      },
+      {
+       "name": "카쿠노",
+       "slug": "카쿠노",
+       "rank": 2
+      },
+      {
+       "name": "라미 사파리",
+       "slug": "라미-사파리",
+       "rank": 3
+      },
+      {
+       "name": "트위스비 에코",
+       "slug": "트위스비-에코",
+       "rank": 4
+      },
+      {
+       "name": "진하오 82",
+       "slug": "진하오-82",
+       "rank": 5
+      }
+     ]
+    },
+    {
+     "model": "Claude",
      "ok": true,
      "says": false,
      "kind": null,
@@ -64,7 +122,7 @@
      ]
     },
     {
-     "model": "Gemini 3.5 Flash-Lite",
+     "model": "Gemini",
      "ok": true,
      "says": false,
      "kind": null,
@@ -103,31 +161,7 @@
      ]
     },
     {
-     "model": "GPT-6 Luna",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "파이롯트 카쿠노 F촉",
-       "slug": "파이롯트-카쿠노-f촉-2",
-       "rank": 1
-      },
-      {
-       "name": "플래티넘 프레피",
-       "slug": "플래티넘-프레피",
-       "rank": 2
-      },
-      {
-       "name": "라미 사파리",
-       "slug": "라미-사파리",
-       "rank": 3
-      }
-     ]
-    },
-    {
-     "model": "Google AI Overviews",
+     "model": "구글 AI 개요",
      "ok": true,
      "says": false,
      "kind": null,
@@ -161,7 +195,7 @@
      ]
     },
     {
-     "model": "Naver AI Tab",
+     "model": "네이버 AI탭",
      "ok": true,
      "says": false,
      "kind": null,
@@ -208,40 +242,6 @@
        "rank": 8
       }
      ]
-    },
-    {
-     "model": "Naver AI Briefing",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "플래티넘 프레피",
-       "slug": "플래티넘-프레피",
-       "rank": 1
-      },
-      {
-       "name": "카쿠노",
-       "slug": "카쿠노",
-       "rank": 2
-      },
-      {
-       "name": "라미 사파리",
-       "slug": "라미-사파리",
-       "rank": 3
-      },
-      {
-       "name": "트위스비 에코",
-       "slug": "트위스비-에코",
-       "rank": 4
-      },
-      {
-       "name": "진하오 82",
-       "slug": "진하오-82",
-       "rank": 5
-      }
-     ]
     }
    ]
   },
@@ -252,7 +252,39 @@
    "week": "2026-12-13",
    "answers": [
     {
-     "model": "Claude Haiku 5.5",
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "AD810",
+       "slug": "ad810",
+       "rank": 1
+      },
+      {
+       "name": "Gopherwood G110 acoustic guitar",
+       "slug": "gopherwood-g110-acoustic-guitar",
+       "rank": 2
+      },
+      {
+       "name": "Earth 100",
+       "slug": "earth-100",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": []
+    },
+    {
+     "model": "Claude",
      "ok": true,
      "says": false,
      "kind": null,
@@ -291,7 +323,7 @@
      ]
     },
     {
-     "model": "Gemini 3.5 Flash-Lite",
+     "model": "Gemini",
      "ok": true,
      "says": false,
      "kind": null,
@@ -320,31 +352,7 @@
      ]
     },
     {
-     "model": "GPT-6 Luna",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "AD810",
-       "slug": "ad810",
-       "rank": 1
-      },
-      {
-       "name": "Gopherwood G110 acoustic guitar",
-       "slug": "gopherwood-g110-acoustic-guitar",
-       "rank": 2
-      },
-      {
-       "name": "Earth 100",
-       "slug": "earth-100",
-       "rank": 3
-      }
-     ]
-    },
-    {
-     "model": "Google AI Overviews",
+     "model": "구글 AI 개요",
      "ok": true,
      "says": false,
      "kind": null,
@@ -373,7 +381,7 @@
      ]
     },
     {
-     "model": "Naver AI Tab",
+     "model": "네이버 AI탭",
      "ok": true,
      "says": false,
      "kind": null,
@@ -410,14 +418,6 @@
        "rank": 6
       }
      ]
-    },
-    {
-     "model": "Naver AI Briefing",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": []
     }
    ]
   },
@@ -428,7 +428,65 @@
    "week": "2026-12-13",
    "answers": [
     {
-     "model": "Claude Haiku 5.5",
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Callaway Quantum Max",
+       "slug": "callaway-quantum-max-2",
+       "rank": 1
+      },
+      {
+       "name": "타이틀리스트 GT3",
+       "slug": "타이틀리스트-gt3",
+       "rank": 2
+      },
+      {
+       "name": "스릭슨 ZXi",
+       "slug": "스릭슨-zxi",
+       "rank": 3
+      },
+      {
+       "name": "핑 G440 Max",
+       "slug": "핑-g440-max",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "캘러웨이 퀀텀 드라이버",
+       "slug": "캘러웨이-퀀텀-드라이버",
+       "rank": 1
+      },
+      {
+       "name": "테일러메이드 Qi4D",
+       "slug": "테일러메이드-qi4d",
+       "rank": 2
+      },
+      {
+       "name": "핑 G440 K",
+       "slug": "핑-g440-k",
+       "rank": 3
+      },
+      {
+       "name": "코브라 OPTM",
+       "slug": "코브라-optm",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "Claude",
      "ok": true,
      "says": false,
      "kind": null,
@@ -477,7 +535,7 @@
      ]
     },
     {
-     "model": "Gemini 3.5 Flash-Lite",
+     "model": "Gemini",
      "ok": true,
      "says": false,
      "kind": null,
@@ -536,36 +594,7 @@
      ]
     },
     {
-     "model": "GPT-6 Luna",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "Callaway Quantum Max",
-       "slug": "callaway-quantum-max-2",
-       "rank": 1
-      },
-      {
-       "name": "타이틀리스트 GT3",
-       "slug": "타이틀리스트-gt3",
-       "rank": 2
-      },
-      {
-       "name": "스릭슨 ZXi",
-       "slug": "스릭슨-zxi",
-       "rank": 3
-      },
-      {
-       "name": "핑 G440 Max",
-       "slug": "핑-g440-max",
-       "rank": 4
-      }
-     ]
-    },
-    {
-     "model": "Google AI Overviews",
+     "model": "구글 AI 개요",
      "ok": true,
      "says": false,
      "kind": null,
@@ -604,7 +633,7 @@
      ]
     },
     {
-     "model": "Naver AI Tab",
+     "model": "네이버 AI탭",
      "ok": true,
      "says": false,
      "kind": null,
@@ -641,35 +670,6 @@
        "rank": 6
       }
      ]
-    },
-    {
-     "model": "Naver AI Briefing",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "캘러웨이 퀀텀 드라이버",
-       "slug": "캘러웨이-퀀텀-드라이버",
-       "rank": 1
-      },
-      {
-       "name": "테일러메이드 Qi4D",
-       "slug": "테일러메이드-qi4d",
-       "rank": 2
-      },
-      {
-       "name": "핑 G440 K",
-       "slug": "핑-g440-k",
-       "rank": 3
-      },
-      {
-       "name": "코브라 OPTM",
-       "slug": "코브라-optm",
-       "rank": 4
-      }
-     ]
     }
    ]
   },
@@ -680,7 +680,50 @@
    "week": "2026-12-13",
    "answers": [
     {
-     "model": "Claude Haiku 5.5",
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "Lift",
+       "slug": "lift-2",
+       "rank": 1
+      },
+      {
+       "name": "로지텍 MX Vertical",
+       "slug": "로지텍-mx-vertical",
+       "rank": 2
+      },
+      {
+       "name": "iRiver EQwear-Lady Vertical Grip EV15",
+       "slug": "iriver-eqwear-lady-vertical-grip-ev15",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
      "ok": true,
      "says": true,
      "kind": "left",
@@ -739,7 +782,7 @@
      ]
     },
     {
-     "model": "Gemini 3.5 Flash-Lite",
+     "model": "Gemini",
      "ok": true,
      "says": false,
      "kind": null,
@@ -768,26 +811,7 @@
      ]
     },
     {
-     "model": "GPT-6 Luna",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "Lift",
-       "slug": "lift-2",
-       "rank": 1
-      },
-      {
-       "name": "로지텍 MX Vertical",
-       "slug": "로지텍-mx-vertical",
-       "rank": 2
-      }
-     ]
-    },
-    {
-     "model": "Google AI Overviews",
+     "model": "구글 AI 개요",
      "ok": true,
      "says": true,
      "kind": "left",
@@ -821,7 +845,7 @@
      ]
     },
     {
-     "model": "Naver AI Tab",
+     "model": "네이버 AI탭",
      "ok": true,
      "says": false,
      "kind": null,
@@ -853,30 +877,6 @@
        "rank": 5
       }
      ]
-    },
-    {
-     "model": "Naver AI Briefing",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "Lift",
-       "slug": "lift-2",
-       "rank": 1
-      },
-      {
-       "name": "로지텍 MX Vertical",
-       "slug": "로지텍-mx-vertical",
-       "rank": 2
-      },
-      {
-       "name": "iRiver EQwear-Lady Vertical Grip EV15",
-       "slug": "iriver-eqwear-lady-vertical-grip-ev15",
-       "rank": 3
-      }
-     ]
     }
    ]
   },
@@ -887,7 +887,29 @@
    "week": "2026-12-13",
    "answers": [
     {
-     "model": "Claude Haiku 5.5",
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": []
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "즈윌링",
+       "slug": "즈윌링",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "model": "Claude",
      "ok": true,
      "says": false,
      "kind": null,
@@ -936,7 +958,7 @@
      ]
     },
     {
-     "model": "Gemini 3.5 Flash-Lite",
+     "model": "Gemini",
      "ok": true,
      "says": false,
      "kind": null,
@@ -975,15 +997,7 @@
      ]
     },
     {
-     "model": "GPT-6 Luna",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": []
-    },
-    {
-     "model": "Google AI Overviews",
+     "model": "구글 AI 개요",
      "ok": true,
      "says": false,
      "kind": null,
@@ -1017,7 +1031,7 @@
      ]
     },
     {
-     "model": "Naver AI Tab",
+     "model": "네이버 AI탭",
      "ok": true,
      "says": false,
      "kind": null,
@@ -1054,20 +1068,6 @@
        "rank": 6
       }
      ]
-    },
-    {
-     "model": "Naver AI Briefing",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "즈윌링",
-       "slug": "즈윌링",
-       "rank": 3
-      }
-     ]
     }
    ]
   },
@@ -1078,7 +1078,80 @@
    "week": "2026-12-13",
    "answers": [
     {
-     "model": "Claude Haiku 5.5",
+     "model": "ChatGPT",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "다이와 레가리스 LT (25년형)",
+       "slug": "다이와-레가리스-lt-25년형",
+       "rank": 1
+      },
+      {
+       "name": "시마노 26 나스키 (Shimano Nasci 26)",
+       "slug": "시마노-26-나스키-shimano-nasci-26",
+       "rank": 2
+      },
+      {
+       "name": "시마노 25 울테그라 (Shimano 25 Ultegra)",
+       "slug": "시마노-25-울테그라-shimano-25-ultegra",
+       "rank": 3
+      },
+      {
+       "name": "레가리스 LT 2500S-XH",
+       "slug": "레가리스-lt-2500s-xh",
+       "rank": 4
+      }
+     ]
+    },
+    {
+     "model": "네이버 AI 브리핑",
+     "ok": true,
+     "says": false,
+     "kind": null,
+     "quote": null,
+     "names": [
+      {
+       "name": "다이와 레가리스",
+       "slug": "다이와-레가리스",
+       "rank": 1
+      },
+      {
+       "name": "시마노 나스키",
+       "slug": "시마노-나스키",
+       "rank": 2
+      },
+      {
+       "name": "시마노 세도나",
+       "slug": "시마노-세도나",
+       "rank": 3
+      },
+      {
+       "name": "시마노 반포드 (Shimano Vanford)",
+       "slug": "시마노-반포드-shimano-vanford",
+       "rank": 4
+      },
+      {
+       "name": "Shimano Stradic",
+       "slug": "shimano-stradic",
+       "rank": 5
+      },
+      {
+       "name": "프림스",
+       "slug": "프림스",
+       "rank": 6
+      },
+      {
+       "name": "시마노 울테그라",
+       "slug": "시마노-울테그라",
+       "rank": 7
+      }
+     ]
+    },
+    {
+     "model": "Claude",
      "ok": true,
      "says": false,
      "kind": null,
@@ -1117,7 +1190,7 @@
      ]
     },
     {
-     "model": "Gemini 3.5 Flash-Lite",
+     "model": "Gemini",
      "ok": true,
      "says": false,
      "kind": null,
@@ -1171,36 +1244,7 @@
      ]
     },
     {
-     "model": "GPT-6 Luna",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "다이와 레가리스 LT (25년형)",
-       "slug": "다이와-레가리스-lt-25년형",
-       "rank": 1
-      },
-      {
-       "name": "시마노 26 나스키 (Shimano Nasci 26)",
-       "slug": "시마노-26-나스키-shimano-nasci-26",
-       "rank": 2
-      },
-      {
-       "name": "시마노 25 울테그라 (Shimano 25 Ultegra)",
-       "slug": "시마노-25-울테그라-shimano-25-ultegra",
-       "rank": 3
-      },
-      {
-       "name": "레가리스 LT 2500S-XH",
-       "slug": "레가리스-lt-2500s-xh",
-       "rank": 4
-      }
-     ]
-    },
-    {
-     "model": "Google AI Overviews",
+     "model": "구글 AI 개요",
      "ok": true,
      "says": false,
      "kind": null,
@@ -1239,7 +1283,7 @@
      ]
     },
     {
-     "model": "Naver AI Tab",
+     "model": "네이버 AI탭",
      "ok": true,
      "says": false,
      "kind": null,
@@ -1278,50 +1322,6 @@
       {
        "name": "금양 제니스 5000",
        "slug": "금양-제니스-5000",
-       "rank": 7
-      }
-     ]
-    },
-    {
-     "model": "Naver AI Briefing",
-     "ok": true,
-     "says": false,
-     "kind": null,
-     "quote": null,
-     "names": [
-      {
-       "name": "다이와 레가리스",
-       "slug": "다이와-레가리스",
-       "rank": 1
-      },
-      {
-       "name": "시마노 나스키",
-       "slug": "시마노-나스키",
-       "rank": 2
-      },
-      {
-       "name": "시마노 세도나",
-       "slug": "시마노-세도나",
-       "rank": 3
-      },
-      {
-       "name": "시마노 반포드 (Shimano Vanford)",
-       "slug": "시마노-반포드-shimano-vanford",
-       "rank": 4
-      },
-      {
-       "name": "Shimano Stradic",
-       "slug": "shimano-stradic",
-       "rank": 5
-      },
-      {
-       "name": "프림스",
-       "slug": "프림스",
-       "rank": 6
-      },
-      {
-       "name": "시마노 울테그라",
-       "slug": "시마노-울테그라",
        "rank": 7
       }
      ]

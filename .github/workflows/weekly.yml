@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data && (git diff --cached --quiet || (git commit -m '새 측정 주 자료' && git push))
+          git add data && (git diff --cached --quiet || (git commit -m '새 측정 주 자료' && (git push || (git pull --rebase && git push) || true)))
       - uses: actions/configure-pages@v5
         id: p
       - run: sudo apt-get install -y fonts-noto-cjk && npm run build && npm run og

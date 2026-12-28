@@ -3,7 +3,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const html = document.documentElement, BASE = html.dataset.base;
 const save = (h) => { try { localStorage.setItem('hand', h); } catch {} };
 function setHand(h) { html.dataset.hand = h; save(h); $$('[data-flip]').forEach((b) => { b.textContent = h === 'left' ? '오른손으로 보기' : '왼손으로 보기'; }); }
-setHand(html.dataset.hand || 'left');
+if (html.dataset.hand) setHand(html.dataset.hand);
 $$('[data-flip]').forEach((b) => b.addEventListener('click', () => setHand(html.dataset.hand === 'left' ? 'right' : 'left')));
 
 const toast = $('.toast'); let tt;
@@ -57,7 +57,9 @@ if (box) {
     const q = key(box.value); if (!q) { out.textContent = ''; return; }
     if (!names) { await load(); if (!names) return; }
     if (q !== key(box.value)) return;
-    const hit = names.filter((n) => n.keys.some((k) => k.includes(q) || (k.length > 3 && q.includes(k)))).slice(0, 6);
+    // 붙여 쓴 이름이 통째로 맞는 것 먼저, 다음은 친 낱말이 모두 들어 있는 것, 마지막은 물건 이름
+    const words = box.value.split(/\s+/).map(key).filter(Boolean), rank = (n) => n.keys.some((k) => k === q) ? 0 : n.keys.some((k) => k.includes(q) || (!n.tool && k.length > 3 && q.includes(k))) ? 1 : words.length > 1 && words.filter((w) => !names.some((x) => x.tool && x.keys.includes(w))).length && words.every((w) => n.keys.some((k) => k.includes(w)) || names.some((x) => x.tool && x.keys.includes(w))) ? 2 : n.tool && words.some((w) => n.keys.includes(w)) ? 3 : 9;
+    const hit = names.map((n) => [rank(n), n]).filter(([r]) => r < 9).sort((a, b) => a[0] - b[0]).map(([, n]) => n).filter((n, i, a) => a.findIndex((m) => m.name === n.name) === i).slice(0, 6);
     if (hit.length) { out.innerHTML = hit.map((n) => `<a href="${esc(n.url)}"><b>${esc(n.name)}</b><span>${esc(n.say)}</span></a>`).join(''); return; }
     const t = box.value.trim();
     out.innerHTML = `<p>${esc(t)}: 아직 확인하지 못한 이름이에요. 사기 전에 가게에 이렇게 물어보세요.</p><button class="btn y" type="button" data-copy="${esc(t)}, 왼손용이 따로 있나요? 있으면 정확한 모델명을 알려 주세요.">물어볼 말 복사</button>`;

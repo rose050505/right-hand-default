@@ -9,6 +9,8 @@ const at = (p) => new URL(p, root);
 const tools = JSON.parse(await readFile(at('data/tools.json'), 'utf8'));
 await mkdir(at('data/weeks/'), { recursive: true });
 const have = new Set((await readdir(at('data/weeks/'))).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, 10)));
+// 여섯 개가 다 차지 않은 주는 다음에 다시 받는다.
+for (const w of [...have]) if (Object.keys(JSON.parse(await readFile(at(`data/weeks/${w}.json`), 'utf8')).tools).length < tools.length) have.delete(w);
 const force = process.argv.includes('--force');
 const status = (o) => writeFile(at('data/status.json'), JSON.stringify({ checked_at: new Date().toISOString(), ...o }, null, 1) + '\n');
 const back = (week, n) => { const d = new Date(`${week}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - 7 * n); return d.toISOString().slice(0, 10); };
@@ -30,7 +32,8 @@ try {
         // 받은 원문은 .cache/ 에만 둔다(저장소에 올리지 않는다). 세는 규칙을 고쳐도 다시 부르지 않는다.
         const keep = at(`.cache/${week}/${t.id}.json`);
         let r;
-        if (existsSync(keep)) r = { body: JSON.parse(await readFile(keep, 'utf8')) };
+        const old = !force && existsSync(keep) ? JSON.parse(await readFile(keep, 'utf8')) : null;
+        if (old?.question?.slug === t.slug) r = { body: old };
         else {
           r = await get(`/questions/${encodeURIComponent(t.slug)}/results`, { week });
           calls++; left = r.left; stale ||= !!r.stale;
@@ -39,7 +42,8 @@ try {
         const s = slim(r.body);
         if (s.week === week) out.tools[t.id] = s;
       } catch (e) {
-        if (e.code !== 'WEEK_NOT_MEASURED' && e.code !== 'NOT_FOUND') throw e;
+        // 지난 주를 못 받은 것은 알리기만 한다. 이번 주 자료까지 늦은 것으로 보이면 안 된다.
+        if (week === newest && e.code !== 'WEEK_NOT_MEASURED' && e.code !== 'NOT_FOUND') throw e;
         console.warn(`${week} ${t.id}: ${e.code}`);
       }
     }

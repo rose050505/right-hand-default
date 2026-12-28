@@ -22,12 +22,13 @@ p{margin:0 0 12px}
 .pad{position:relative;margin:18px 0 0;height:210px;background:var(--deep);touch-action:none;cursor:crosshair;overflow:hidden;user-select:none;-webkit-user-select:none}
 .pad canvas{position:absolute;inset:0;width:100%;height:100%}
 .pad .say{position:absolute;left:18px;right:18px;top:16px;font-size:18px;font-weight:700;line-height:1.4;pointer-events:none;margin:0;z-index:1}
-.pad .hint{position:absolute;inset:0;pointer-events:none}
-.pad .hint path{fill:none;stroke:var(--line);stroke-width:26;stroke-linecap:round}
-.pad.done .hint{display:none}
+.pad .dot{position:absolute;left:50%;top:66%;width:30px;height:30px;margin:-15px;border-radius:50%;background:var(--yellow);pointer-events:none;animation:beat 1.8s infinite}
+@keyframes beat{0%{box-shadow:0 0 0 0 #ffcf3388}70%,100%{box-shadow:0 0 0 26px #ffcf3300}}
+.pad.done .dot{display:none}
 .pick{display:flex;gap:18px;padding-top:4px}
 [data-hand=left] .pick{justify-content:flex-start}[data-hand=right] .pick{justify-content:flex-end}
 .lead{font-size:clamp(20px,5.2vw,28px);font-weight:700;line-height:1.42;letter-spacing:-.02em;margin:26px 0 6px;max-width:24em}
+.lead2{margin:0 0 4px;max-width:34em}.lead2 strong{display:block;font-size:19px;margin-top:10px}
 .lead b,.say b{color:var(--yellow);font-weight:800}
 
 /* 매트 위에 놓인 물건 */
@@ -105,5 +106,8 @@ html:not([data-hand=right]) .r{display:none}html[data-hand=right] .l{display:non
  .sheet{margin-inline:0;padding-inline:36px}
  .rest{columns:3}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .more summary{cursor:pointer;font-weight:800;font-size:18px;min-height:48px;padding:12px 0;border-top:2px solid var(--ink);text-decoration:underline;text-underline-offset:4px}
+.new{display:inline-block;margin-left:6px;background:var(--yellow);color:var(--ink);padding:0 7px;font-size:14px}
+.st.try{color:#7a5200}
+.tools li:nth-child(1) svg{transition-delay:0ms}.tools li:nth-child(2) svg{transition-delay:90ms}.tools li:nth-child(3) svg{transition-delay:180ms}.tools li:nth-child(4) svg{transition-delay:270ms}.tools li:nth-child(5) svg{transition-delay:360ms}.tools li:nth-child(6) svg{transition-delay:450ms}

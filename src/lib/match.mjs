@@ -19,7 +19,7 @@ export function matchHand(name, table, group) {
   return best;
 }
 
-const ORDER = { left_model: 0, both: 1, right_only: 2, unknown: 3 };
+const ORDER = { left_model: 0, both: 1, try: 2, right_only: 3, unknown: 4 };
 
 /** 질문 하나의 답들에서 이름을 모아 왼손 판정을 붙인다. */
 export function rowsFor(answers, table, group) {

@@ -56,13 +56,13 @@
    "mx vertical",
    "mx 버티컬"
   ],
-  "status": "unknown",
+  "status": "right_only",
   "buy_name": null,
   "kr": null,
-  "evidence_url": null,
-  "source_kind": "none",
+  "evidence_url": "https://www.logitech.com/content/dam/logitech/en/business/pdf/mx-vertical-advanced-ergo-mouse-data-sheet.pdf",
+  "source_kind": "maker",
   "checked": "2026-12-29",
-  "note": "로지텍 제품 페이지에 왼손 얘기가 없어요. 같은 회사의 Lift에는 왼손용이 있어요."
+  "note": "로지텍 사양서에 오른손이라고 적혀 있어요. 같은 회사의 Lift에는 왼손용이 있어요."
  },
  {
   "group": "mouse",
@@ -145,12 +145,22 @@
    "lamy 사파리"
   ],
   "status": "left_model",
-  "buy_name": "라미 펜촉 스틸 LH (LMZ50 ST LH)",
+  "buy_name": "라미 사파리 + 왼손용 펜촉 LH",
   "kr": true,
   "evidence_url": "https://lamyshop.kr/product/%ED%8E%9C%EC%B4%89-%EC%8A%A4%ED%8B%B8-lh/3392/",
   "source_kind": "maker",
   "checked": "2026-12-29",
-  "note": "왼손용 펜촉(LH)이 따로 있어요. 라미 한국 온라인 스토어에서 펜촉만 팔아요. 펜은 그대로 두고 촉만 갈아 끼우면 돼요."
+  "note": "왼손용 펜촉(LH)이 따로 있어요. 사파리를 산 뒤 촉만 갈아 끼우세요. 라미 한국 온라인 스토어에서는 12월 29일에 품절이었으니 다른 가게도 찾아보세요. 촉을 바꿔도 잉크가 마르기 전에 손이 닿으면 번져요.",
+  "finds": [
+   [
+    "펜 찾기",
+    "라미 사파리 만년필"
+   ],
+   [
+    "왼손용 펜촉 찾기",
+    "라미 펜촉 LH"
+   ]
+  ]
  },
  {
   "group": "pen",
@@ -174,13 +184,13 @@
    "preppy",
    "프레피"
   ],
-  "status": "unknown",
-  "buy_name": null,
+  "status": "try",
+  "buy_name": "플래티넘 프레피 EF",
   "kr": null,
-  "evidence_url": null,
-  "source_kind": "none",
+  "evidence_url": "https://www.gouletpens.com/blogs/fountain-pen-blog/fountain-pens-for-lefties",
+  "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "왼손용을 찾지 못했어요."
+  "note": "왼손 전용은 아니에요. 만년필 가게 굴레가 글씨 옆이나 위에서 손을 두는 왼손잡이에게 가는 촉(EF)을 권해요."
  },
  {
   "group": "pen",
@@ -189,13 +199,13 @@
    "twsbi eco",
    "트위스비 에코"
   ],
-  "status": "unknown",
-  "buy_name": null,
+  "status": "try",
+  "buy_name": "트위스비 에코",
   "kr": null,
-  "evidence_url": null,
-  "source_kind": "none",
+  "evidence_url": "https://www.gouletpens.com/blogs/fountain-pen-blog/fountain-pens-for-lefties",
+  "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "왼손용을 찾지 못했어요."
+  "note": "왼손 전용은 아니에요. 만년필 가게 굴레가 글씨 아래에 손을 두고 쓰는 왼손잡이에게 권해요."
  },
  {
   "group": "pen",
@@ -422,17 +432,18 @@
    "퀀텀 맥스"
   ],
   "status": "left_model",
-  "buy_name": "캘러웨이 퀀텀 맥스 드라이버 좌타용",
-  "kr": false,
-  "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/callaway-quantum-max-driver/left-handed-stiff-graphite-45dot75in-d-42647988052",
+  "buy_name": "캘러웨이 퀀텀 MAX 드라이버 좌타 주문제작",
+  "kr": true,
+  "evidence_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1329946",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "좌타용이 나와요. 로프트마다 다를 수 있으니 각도까지 물어보세요.",
+  "note": "컴퓨존에 좌타 주문제작으로 올라와 있어요. 남성용 한 가지를 확인했고, 각도와 샤프트는 물어보세요.",
   "exclude": [
    "quantum max d",
    "quantum max-d",
    "퀀텀 맥스 d"
-  ]
+  ],
+  "say": "좌타용을 주문제작으로 팔아요"
  },
  {
   "group": "driver",
@@ -501,18 +512,19 @@
    "elyte",
    "캘러웨이 엘리트"
   ],
-  "status": "left_model",
+  "status": "try",
   "buy_name": "캘러웨이 엘리트 드라이버 좌타용",
   "kr": false,
   "evidence_url": "https://www.2ndswing.com/golf-clubs/drivers/callaway-elyte-driver?archived_redirect=1",
   "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "좌타용이 중고로 팔린 기록을 확인했어요. 새것이 있는지는 물어보세요.",
+  "note": "해외 가게에서 중고로 팔린 좌타용을 봤어요. 새것이 있는지는 물어보세요.",
   "exclude": [
    "트리플",
    "max",
    "맥스"
-  ]
+  ],
+  "say": "좌타용은 중고에서만 확인했어요"
  },
  {
   "group": "driver",
@@ -570,13 +582,13 @@
    "ultegra",
    "울테그라"
   ],
-  "status": "unknown",
-  "buy_name": null,
+  "status": "both",
+  "buy_name": "시마노 울테그라",
   "kr": null,
-  "evidence_url": null,
-  "source_kind": "none",
+  "evidence_url": "https://www.tacklewarehouse.com/Shimano_Ultegra_FD_Spinning_Reels/descpage-SUFD.html",
+  "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "핸들을 바꿔 끼울 수 있는지 아직 확인하지 못했어요."
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. FD 모델로 확인했으니 다른 해 모델이면 물어보세요."
  },
  {
   "group": "reel",
@@ -585,13 +597,13 @@
    "legalis",
    "레가리스"
   ],
-  "status": "unknown",
-  "buy_name": null,
+  "status": "both",
+  "buy_name": "다이와 레가리스 LT",
   "kr": null,
-  "evidence_url": null,
-  "source_kind": "none",
+  "evidence_url": "https://www.tacklewarehouse.com/Daiwa_Legalis_LT_Spinning_Reels/descpage-LEGLT.html",
+  "source_kind": "retailer",
   "checked": "2026-12-29",
-  "note": "핸들을 바꿔 끼울 수 있는지 아직 확인하지 못했어요."
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. 해외에서 파는 LT 모델로 확인했으니 국내 신형이면 물어보세요."
  },
  {
   "group": "knife",
@@ -611,9 +623,10 @@
  },
  {
   "group": "knife",
-  "name": "글로벌",
+  "name": "글로벌 양날 칼",
   "aliases": [
-   "global"
+   "global",
+   "글로벌"
   ],
   "status": "both",
   "buy_name": "글로벌 G-2",
@@ -621,7 +634,8 @@
   "evidence_url": "https://www.yoshikin.co.jp/2995/",
   "source_kind": "maker",
   "checked": "2026-12-29",
-  "note": "대부분 양날이라 누구나 쓴다고 제조사가 답했어요. 외날인 데바와 야나기바는 왼손용을 따로 사야 해요."
+  "note": "대부분 양날이라 누구나 쓴다고 제조사가 답했어요. 외날인 데바와 야나기바는 왼손용을 따로 사야 해요.",
+  "say": "양날이면 어느 손으로든 쓸 수 있어요"
  },
  {
   "group": "knife",
@@ -632,7 +646,7 @@
    "슌",
    "旬"
   ],
-  "status": "both",
+  "status": "try",
   "buy_name": "슌 클래식",
   "kr": null,
   "evidence_url": "https://shun.kaiusa.com/faq",
@@ -691,5 +705,20 @@
   "checked": "2026-12-29",
   "note": "한쪽만 간 칼은 왼손용을 따로 사야 해요. 데바와 야나기바가 여기 들어가요.",
   "generic": true
+ },
+ {
+  "group": "reel",
+  "name": "다이와 크로스파이어 LT",
+  "aliases": [
+   "crossfire lt",
+   "크로스파이어"
+  ],
+  "status": "both",
+  "buy_name": "다이와 크로스파이어 LT",
+  "kr": null,
+  "note": "핸들을 왼쪽과 오른쪽 어디에나 끼울 수 있어요. 해외에서 파는 모델로 확인했으니 국내 신형이면 물어보세요.",
+  "evidence_url": "https://www.tacklewarehouse.com/Daiwa_Crossfire_LT_Spinning_Reels/descpage-DCSR.html",
+  "source_kind": "retailer",
+  "checked": "2026-12-29"
  }
 ]
